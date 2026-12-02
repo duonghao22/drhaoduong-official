@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DRHAODUONG — Tài Sản Số & Triết Lý Nhịp Sống Bền Lâu</title>
+  <meta name="description" content="DRHAODUONG: Bảo dưỡng Cỗ xe Đời người – An định Thân Tâm Trí – Kiến tạo Tự do Số. 10 Lĩnh vực tinh tuyển và 32+ công trình khoa học kiểm chứng." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&subset=vietnamese&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            navy: '#0B132B',
+            navyLight: '#131E3E',
+            gold: '#D4AF37',
+            goldSoft: '#E9D282',
+            porcelain: '#F8FAFC'
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            serif: ['"Playfair Display"', '"Times New Roman"', 'serif']
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #0B132B;
+      color: #F8FAFC;
+      font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+    .glass {
+      background: rgba(19, 30, 62, 0.58);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(212, 175, 55, 0.24);
+    }
+    .glass-light {
+      background: rgba(248, 250, 252, 0.04);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+    .halo-ring {
+      background: radial-gradient(circle at center, rgba(212, 175, 55, 0.28) 0%, rgba(212, 175, 55, 0.06) 45%, transparent 72%);
+    }
+    /* 4D Interactive Flip Card */
+    .flip-scene {
+      perspective: 1200px;
+    }
+    .flip-card {
+      position: relative;
+      width: 100%;
+      height: 290px;
+      transform-style: preserve-3d;
+      transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+    .flip-card.is-flipped {
+      transform: rotateY(180deg);
+    }
+    .flip-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 1rem;
+    }
+    .flip-back {
+      transform: rotateY(180deg);
+    }
+    @keyframes pulseGold {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.35); }
+      50% { box-shadow: 0 0 32px 6px rgba(212, 175, 55, 0.22); }
+    }
+    .gold-pulse {
+      animation: pulseGold 4s ease-in-out infinite;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-gold selection:text-navy">
+
+  <!-- Ambient Luxury Glow -->
+  <div class="pointer-events-none fixed inset-0 z-0 overflow-hidden">
+    <div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[780px] h-[520px] halo-ring"></div>
+    <div class="absolute bottom-0 right-0 w-[520px] h-[420px] halo-ring opacity-60"></div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 glass border-b border-gold/20">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#hero" class="flex items-center gap-3 group">
+        <span class="w-9 h-9 rounded-full border border-gold flex items-center justify-center text-gold font-serif font-bold text-sm tracking-wider group-hover:bg-gold group-hover:text-navy transition">DH</span>
+        <span class="font-serif font-bold text-lg tracking-widest text-porcelain">DRHAODUONG</span>
+      </a>
+      <nav class="hidden md:flex items-center gap-7 text-sm text-porcelain/85 font-medium">
+        <a href="#pillars" class="hover:text-gold transition">10 Lĩnh Vực</a>
+        <a href="#story" class="hover:text-gold transition">Tâm Sự &amp; Khoa Học</a>
+        <a href="#store" class="hover:text-gold transition">Tài Sản Số</a>
+        <a href="#connect" class="hover:text-gold transition">Kết Nối</a>
+      </nav>
+      <button onclick="openEbookModal()" class="px-4 py-2 rounded-full bg-gold text-navy font-semibold text-xs sm:text-sm hover:bg-goldSoft transition shadow-lg">
+        Nhận Ebook
+      </button>
+    </div>
+  </header>
+
+  <main class="relative z-10">
+
+    <!-- 1. HERO SECTION -->
+    <section id="hero" class="max-w-6xl mx-auto px-4 sm:px-6 pt-16 pb-20 sm:pt-24 sm:pb-24 text-center">
+      <div class="relative inline-flex items-center justify-center mb-8">
+        <div class="w-28 h-28 sm:w-32 sm:h-32 rounded-full border-2 border-gold/70 flex items-center justify-center glass gold-pulse">
+          <div class="text-center">
+            <div class="font-serif text-2xl sm:text-3xl font-bold text-gold tracking-widest">DH</div>
+            <div class="text-[9px] tracking-[0.26em] text-porcelain/75 uppercase mt-0.5">Since 35+</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="inline-block px-4 py-1.5 rounded-full glass-light text-gold text-xs font-semibold tracking-[0.2em] uppercase mb-6">
+        Quiet Luxury Digital Hub • DRHAODUONG
+      </div>
+
+      <h1 class="font-serif text-3xl sm:text-5xl lg:text-6xl font-bold text-porcelain leading-tight max-w-4xl mx-auto">
+        Bảo Dưỡng Cỗ Xe Đời Người —
+        <span class="text-gold italic block mt-2">An Định Thân Tâm Trí • Kiến Tạo Tự Do Số</span>
+      </h1>
+
+      <p class="mt-6 text-base sm:text-lg text-porcelain/80 max-w-2xl mx-auto leading-relaxed">
+        Không gian tâm sự tri kỷ dành cho người cầm lái trưởng thành: chuyển hóa tri thức khoa học chuẩn mực thành lối sống bình an, nền móng vững chắc và tài sản số tự vận hành.
+      </p>
+
+      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+        <button onclick="openEbookModal()" class="w-full sm:w-auto px-8 py-4 rounded-xl bg-gold text-navy font-bold text-base hover:bg-goldSoft transition shadow-xl shadow-gold/15 flex items-center justify-center gap-2">
+          <span>Nhận Bộ Ebook Miễn Phí</span>
+          <span aria-hidden="true">→</span>
+        </button>
+        <button onclick="downloadVCard()" class="w-full sm:w-auto px-8 py-4 rounded-xl glass text-porcelain font-semibold text-base hover:border-gold hover:text-gold transition flex items-center justify-center gap-2">
+          <span>Tải Danh Thiếp Số (.vcf)</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- 2. SOCIAL PROOF COUNTERS -->
+    <section id="proof" class="max-w-6xl mx-auto px-4 sm:px-6 pb-20">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="glass rounded-2xl p-8 text-center">
+          <div class="font-serif text-4xl sm:text-5xl font-bold text-gold counter" data-target="10" data-suffix="">0</div>
+          <div class="mt-2 text-sm sm:text-base font-semibold text-porcelain">Lĩnh Vực Tinh Tuyển</div>
+          <p class="mt-1 text-xs text-porcelain/65">Đồng hành trọn vẹn từ sức khỏe tuổi 35+, gia sản đến không gian sống.</p>
+        </div>
+        <div class="glass rounded-2xl p-8 text-center">
+          <div class="font-serif text-4xl sm:text-5xl font-bold text-gold counter" data-target="32" data-suffix="+">0</div>
+          <div class="mt-2 text-sm sm:text-base font-semibold text-porcelain">Công Trình Khoa Học &amp; Giải Nobel</div>
+          <p class="mt-1 text-xs text-porcelain/65">Kiểm chứng kết nối trực tiếp HTTP 200 từ NobelPrize, PubMed Central, FAO, UNESCO.</p>
+        </div>
+        <div class="glass rounded-2xl p-8 text-center">
+          <div class="font-serif text-4xl sm:text-5xl font-bold text-gold counter" data-target="100" data-suffix="%">0</div>
+          <div class="mt-2 text-sm sm:text-base font-semibold text-porcelain">Giải Pháp Tự Nhiên &amp; Tự Động Hóa</div>
+          <p class="mt-1 text-xs text-porcelain/65">Minh bạch nguồn gốc, chuẩn y đức và tôn trọng nhịp sinh học con người.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. SA BÀN 10 LĨNH VỰC & THẺ LẬT TƯƠNG TÁC 4D -->
+    <section id="pillars" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-t border-gold/15">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-semibold tracking-[0.22em] text-gold uppercase">Chạm Để Chuyển Hóa Góc Nhìn</span>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-porcelain mt-2">Thẻ Lật Tương Tác 4D &amp; Sa Bàn 10 Lĩnh Vực</h2>
+        <p class="mt-3 text-sm sm:text-base text-porcelain/75">Bấm vào từng thẻ bên dưới để lật mở ẩn dụ đời thường kèm âm chuông tĩnh tâm nhẹ nhàng.</p>
+      </div>
+
+      <!-- 4 Interactive Flip Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+        <div class="flip-scene" onclick="flipCard(this)">
+          <div class="flip-card">
+            <div class="flip-face glass p-6 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold tracking-widest text-gold uppercase">Thẻ 01 • Sinh Lực 35+</span>
+                <h3 class="font-serif text-xl font-bold text-porcelain mt-3">Cỗ Xe Hạng Sang Đang Hụt Hơi?</h3>
+                <p class="mt-3 text-sm text-porcelain/75">Ngoài bàn tiệc vẫn điềm tĩnh, nhưng đêm muộn mới nghe tiếng động cơ mệt mỏi.</p>
+              </div>
+              <div class="text-xs text-gold font-semibold flex items-center justify-between pt-4 border-t border-gold/20">
+                <span>Bấm để lật góc nhìn</span><span>↻</span>
+              </div>
+            </div>
+            <div class="flip-face flip-back bg-gradient-to-br from-gold/20 to-navyLight border border-gold p-6 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold tracking-widest text-gold uppercase">Ẩn Dụ DRHAODUONG</span>
+                <p class="mt-3 text-sm text-porcelain leading-relaxed">Không ai giữ xe sang bền bỉ bằng cách đạp ga khi <strong>đường ống nghẽn cặn</strong>. Ngủ đúng nhịp và giữ lòng mạch thông thoáng (Nobel 1998) giúp ngọn đèn sáng êm từ gốc.</p>
+              </div>
+              <span class="text-xs text-goldSoft font-medium">Chạm lần nữa để quay lại</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-scene" onclick="flipCard(this)">
+          <div class="flip-card">
+            <div class="flip-face glass p-6 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold tracking-widest text-gold uppercase">Thẻ 02 • Gia Sản &amp; Đất</span>
+                <h3 class="font-serif text-xl font-bold text-porcelain mt-3">Mùa Mưa Thuận Có Quên Xây Đập?</h3>
+                <p class="mt-3 text-sm text-porcelain/75">Kiếm tiền lúc thị trường lên là bản lĩnh, giữ bình an qua mùa hạn mới là tầm nhìn.</p>
+              </div>
+              <div class="text-xs text-gold font-semibold flex items-center justify-between pt-4 border-t border-gold/20">
+                <span>Bấm để lật góc nhìn</span><span>↻</span>
+              </div>
+            </div>
+            <div class="flip-face flip-back bg-gradient-to-br from-gold/20 to-navyLight border border-gold p-6 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold tracking-widest text-gold uppercase">Ẩn Dụ DRHAODUONG</span>
+                <p class="mt-3 text-sm text-porcelain leading-relaxed">Gia sản vững như <strong>cái đập giữ nước mùa mưa</strong> và <strong>mảnh đất thủy chung</strong> nơi có người ở thật — ưu tiên pháp lý sạch và giấc ngủ ngon mỗi đêm.</p>
+              </div>
+              <span class="text-xs text-goldSoft font-medium">Chạm lần nữa để quay lại</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-scene" onclick="flipCard(this)">
+          <div class="flip-card">
+            <div class="flip-face glass p-6 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold tracking-widest text-gold uppercase">Thẻ 03 • AI Tự Chủ</span>
+                <h3 class="font-serif text-xl font-bold text-porcelain mt-3">Làm Chủ Hay Làm Thuê Cho Công Cụ?</h3>
+                <p class="mt-3 text-sm text-porcelain/75">Mua đủ phần mềm nhưng vẫn bận tối mắt xử lý việc lặp lại mỗi ngày.</p>
+              </div>
+              <div class="text-xs text-gold font-semibold flex items-center justify-between pt-4 border-t border-gold/20">
+                <span>Bấm để lật góc nhìn</span><span>↻</span>
+              </div>
+            </div>
+            <div class="flip-face flip-back bg-gradient-to-br from-gold/20 to-navyLight border border-gold p-6 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold tracking-widest text-gold uppercase">Ẩn Dụ DRHAODUONG</span>
+                <p class="mt-3 text-sm text-porcelain leading-relaxed">Hệ thống tự động giống <strong>người quản gia thầm lặng</strong> đứng sau cánh gà: xếp sẵn mọi thứ ngay ngắn để bạn dành trọn buổi tối cho gia đình.</p>
+              </div>
+              <span class="text-xs text-goldSoft font-medium">Chạm lần nữa để quay lại</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="flip-scene" onclick="flipCard(this)">
+          <div class="flip-card">
+            <div class="flip-face glass p-6 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold tracking-widest text-gold uppercase">Thẻ 04 • Thân Tâm &amp; Bonsai</span>
+                <h3 class="font-serif text-xl font-bold text-porcelain mt-3">Sự Nóng Vội Có Làm Cây Lớn Nhanh?</h3>
+                <p class="mt-3 text-sm text-porcelain/75">Giữa thương trường hối hả, điều khó nhất là giữ tâm trí trầm tĩnh đúng lúc.</p>
+              </div>
+              <div class="text-xs text-gold font-semibold flex items-center justify-between pt-4 border-t border-gold/20">
+                <span>Bấm để lật góc nhìn</span><span>↻</span>
+              </div>
+            </div>
+            <div class="flip-face flip-back bg-gradient-to-br from-gold/20 to-navyLight border border-gold p-6 flex flex-col justify-between">
+              <div>
+                <span class="text-xs font-bold tracking-widest text-gold uppercase">Ẩn Dụ DRHAODUONG</span>
+                <p class="mt-3 text-sm text-porcelain leading-relaxed">Người cầm lái giống <strong>gốc bonsai qua giông bão</strong>: biết tỉa bỏ cành thừa đúng lúc để dồn nhựa sống nuôi thân chính vững vàng.</p>
+              </div>
+              <span class="text-xs text-goldSoft font-medium">Chạm lần nữa để quay lại</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 10 Domains Grid -->
+      <div class="glass rounded-3xl p-6 sm:p-10">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-8">
+          <div>
+            <h3 class="font-serif text-2xl font-bold text-porcelain">Hệ Sinh Thái 10 Trụ Cột DRHAODUONG</h3>
+            <p class="text-sm text-porcelain/70 mt-1">Chọn một trụ cột để xem triết lý ẩn dụ và hành động thực tế.</p>
+          </div>
+          <span class="px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-semibold border border-gold/30 self-start">10/10 Trụ Cột Đang Hoạt Động</span>
+        </div>
+
+        <div id="domainGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3 mb-6"></div>
+
+        <div id="domainSpotlight" class="rounded-2xl bg-navy/80 border border-gold/30 p-6 transition-all">
+          <div class="text-xs font-bold tracking-widest text-gold uppercase" id="spotBadge">Trụ cột 01</div>
+          <h4 class="font-serif text-xl sm:text-2xl font-bold text-porcelain mt-1" id="spotTitle">Sức khỏe &amp; Sinh lý Nam giới 35+</h4>
+          <p class="text-sm sm:text-base text-porcelain/80 mt-2 leading-relaxed" id="spotDesc"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. GÓC TÂM SỰ "MÌNH VÀ BẠN" & KHO TÀI LIỆU KIỂM CHỨNG -->
+    <section id="story" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-t border-gold/15">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+        <!-- Story Column -->
+        <div class="lg:col-span-7 glass rounded-3xl p-7 sm:p-10">
+          <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+            <div>
+              <span class="text-xs font-semibold tracking-[0.2em] text-gold uppercase">Góc Tâm Sự Tri Kỷ</span>
+              <h2 class="font-serif text-2xl sm:text-3xl font-bold text-porcelain mt-1">Ngồi Lại Với Nhau Lúc Đêm Muộn</h2>
+            </div>
+            <button id="speakBtn" onclick="toggleReadPage()" class="px-4 py-2.5 rounded-xl bg-gold/15 border border-gold text-gold text-sm font-semibold hover:bg-gold hover:text-navy transition flex items-center gap-2">
+              <span id="speakIcon">🔊</span>
+              <span id="speakLabel">Đọc Trang Này</span>
+            </button>
+          </div>
+
+          <div id="storyText" class="space-y-4 text-porcelain/85 text-sm sm:text-base leading-relaxed">
+            <p>Bạn thân mến, ở tuổi ngoài ba mươi lăm, trên vai bạn không chỉ là công việc của riêng mình nữa, mà còn là nhịp thở của cả một gia đình và tập thể.</p>
+            <p>Mình hiểu cảm giác lúc khép cửa phòng lại sau một ngày dài: bên ngoài cỗ xe vẫn bóng loáng, nhưng bên trong lại nghe tiếng động cơ bắt đầu hụt hơi. Có những khi ngọn đèn chập chờn không phải vì hết tài năng, mà vì đường ống dẫn nhiên liệu đã lâu chưa được nghỉ ngơi và làm sạch cặn bám.</p>
+            <p>Cũng giống như xây một ngôi nhà, thứ giúp cả nhà ngủ ngon mùa bão không phải lớp sơn hào nhoáng, mà là tầng móng khuất sau lớp đất. Và giống như gốc bonsai đi qua giông bão, người cầm lái giỏi là người biết tĩnh lại mười phút mỗi ngày để giữ nhịp thở đều đặn, bảo toàn gia sản bình an và để người quản gia tự động hóa gánh bớt phần việc lặp lại phía sau.</p>
+          </div>
+          <p id="speechStatus" class="mt-4 text-xs text-goldSoft hidden"></p>
+        </div>
+
+        <!-- Verified Scientific Links Column -->
+        <div class="lg:col-span-5 glass rounded-3xl p-7 sm:p-8">
+          <span class="text-xs font-semibold tracking-[0.2em] text-gold uppercase">Đối Chiếu Khoa Học Quốc Tế</span>
+          <h3 class="font-serif text-xl sm:text-2xl font-bold text-porcelain mt-1 mb-5">Nguồn Kiểm Chứng Mở Trực Tiếp</h3>
+
+          <ul class="space-y-3 text-sm">
+            <li class="p-3.5 rounded-xl bg-navy/70 border border-gold/20 hover:border-gold transition">
+              <a href="https://www.nobelprize.org/prizes/medicine/1998/summary/" target="_blank" rel="noopener" class="font-semibold text-gold hover:underline block">
+                Giải Nobel Y sinh 1998 — Oxit Nitric &amp; Lưu Thông Mạch Máu ↗
+              </a>
+              <span class="text-xs text-porcelain/70">Cơ chế thư giãn thành mạch tự nhiên giúp dòng chảy sinh lực bền bỉ.</span>
+            </li>
+            <li class="p-3.5 rounded-xl bg-navy/70 border border-gold/20 hover:border-gold transition">
+              <a href="https://www.nobelprize.org/prizes/medicine/2016/summary/" target="_blank" rel="noopener" class="font-semibold text-gold hover:underline block">
+                Giải Nobel Y sinh 2016 — Cơ Chế Tự Thực Bào (Autophagy) ↗
+              </a>
+              <span class="text-xs text-porcelain/70">Tế bào tự dọn dẹp và tái tạo khi cơ thể có khoảng nghỉ hợp lý.</span>
+            </li>
+            <li class="p-3.5 rounded-xl bg-navy/70 border border-gold/20 hover:border-gold transition">
+              <a href="https://www.nobelprize.org/prizes/medicine/2017/summary/" target="_blank" rel="noopener" class="font-semibold text-gold hover:underline block">
+                Giải Nobel Y sinh 2017 — Đồng Hồ Nhịp Sinh Học ↗
+              </a>
+              <span class="text-xs text-porcelain/70">Điều phối giấc ngủ sâu, ánh sáng tự nhiên và sự phục hồi ban đêm.</span>
+            </li>
+            <li class="p-3.5 rounded-xl bg-navy/70 border border-gold/20 hover:border-gold transition">
+              <a href="https://www.nobelprize.org/prizes/physics/2024/summary/" target="_blank" rel="noopener" class="font-semibold text-gold hover:underline block">
+                Giải Nobel Vật lý 2024 — Nền Tảng Mạng Nơ-Ron &amp; AI ↗
+              </a>
+              <span class="text-xs text-porcelain/70">Nền móng giúp AI tự động hóa gọn gàng công việc lặp lại cho con người.</span>
+            </li>
+            <li class="p-3.5 rounded-xl bg-navy/70 border border-gold/20 hover:border-gold transition">
+              <a href="https://www.nobelprize.org/prizes/economic-sciences/2024/summary/" target="_blank" rel="noopener" class="font-semibold text-gold hover:underline block">
+                Giải Nobel Kinh tế 2024 &amp; Kinh tế Hành vi (2002, 2017) ↗
+              </a>
+              <span class="text-xs text-porcelain/70">Thể chế minh bạch và kỷ luật tâm lý giúp bảo toàn gia sản dài hạn.</span>
+            </li>
+            <li class="p-3.5 rounded-xl bg-navy/70 border border-gold/20 hover:border-gold transition">
+              <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6261340/" target="_blank" rel="noopener" class="font-semibold text-gold hover:underline block">
+                Thư Viện Y Khoa PubMed Central (NIH) &amp; FAO / UNESCO ↗
+              </a>
+              <span class="text-xs text-porcelain/70">Dữ liệu nghiên cứu mạch máu, tắm rừng giảm cortisol và an toàn thực phẩm.</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. KỆ TÀI SẢN SỐ & SẢN PHẨM TUYỂN CHỌN -->
+    <section id="store" class="max-w-6xl mx-auto px-4 sm:px-6 py-16 border-t border-gold/15">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-semibold tracking-[0.22em] text-gold uppercase">Digital Store &amp; Affiliate Hub</span>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-porcelain mt-2">Kệ Tài Sản Số &amp; Sản Phẩm Chọn Lọc</h2>
+        <p class="mt-3 text-sm sm:text-base text-porcelain/75">Những ấn phẩm tri thức, âm thanh thư giãn và đặc sản sạch minh bạch do DRHAODUONG tuyển chọn.</p>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <!-- Item 1: Ebook Amazon KDP -->
+        <div class="glass rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-semibold mb-4">Ebook Amazon KDP</span>
+            <h3 class="font-serif text-xl font-bold text-porcelain">Nhịp Sống Bền Lâu (Tuổi 35+)</h3>
+            <p class="mt-3 text-sm text-porcelain/75 leading-relaxed">
+              Cuốn sách tâm sự hơn 10.000 từ về 10 trụ cột cuộc sống và kinh doanh, chuyển hóa khoa học đỉnh cao thành ẩn dụ đời thường dễ áp dụng. Tác giả: <strong>DRHAODUONG</strong>.
+            </p>
+          </div>
+          <div class="mt-6 pt-5 border-t border-gold/20 flex flex-wrap gap-2">
+            <button onclick="openEbookModal()" class="w-full py-3 rounded-xl bg-gold text-navy font-bold text-sm hover:bg-goldSoft transition">
+              Xem &amp; Nhận Bản Quà Tặng
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 2: Ambient Frequency Music -->
+        <div class="glass rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-semibold mb-4">Âm Thanh Sạch Bản Quyền</span>
+            <h3 class="font-serif text-xl font-bold text-porcelain">Album Tần Số 432Hz &amp; 528Hz</h3>
+            <p class="mt-3 text-sm text-porcelain/75 leading-relaxed">
+              6 bản nhạc nền không lời tổng hợp thuần khiết giúp thả lỏng thần kinh, thư giãn buổi tối và hỗ trợ giấc ngủ sâu tự nhiên.
+            </p>
+          </div>
+          <div class="mt-6 pt-5 border-t border-gold/20 space-y-2">
+            <button id="freqBtn" onclick="toggleHealingTone()" class="w-full py-3 rounded-xl border border-gold text-gold font-semibold text-sm hover:bg-gold hover:text-navy transition">
+              ▶ Nghe Thử Tần Số 432Hz Trực Tiếp
+            </button>
+          </div>
+        </div>
+
+        <!-- Item 3: Selected Solutions & Clean Specialties -->
+        <div class="glass rounded-2xl p-7 flex flex-col justify-between">
+          <div>
+            <span class="inline-block px-3 py-1 rounded-full bg-gold/15 text-gold text-xs font-semibold mb-4">Giải Pháp &amp; Đặc Sản Thật</span>
+            <h3 class="font-serif text-xl font-bold text-porcelain">Hệ Sinh Thái drhaoduong.com &amp; loanle.online</h3>
+            <p class="mt-3 text-sm text-porcelain/75 leading-relaxed">
+              Giải pháp lối sống nam giới 35+, không gian sống thông minh và đặc sản sạch Miền Tây – Gò Công – Đồng Tháp (xoài sấy, mít sấy, sầu riêng, lạp xưởng thảo mộc Gò Công chỉ đóng gói <strong>500g</strong> minh bạch).
+            </p>
+          </div>
+          <div class="mt-6 pt-5 border-t border-gold/20 grid grid-cols-2 gap-2">
+            <a href="https://drhaoduong.com" target="_blank" rel="noopener" class="py-2.5 text-center rounded-xl bg-porcelain/10 text-porcelain text-xs font-semibold hover:bg-gold hover:text-navy transition">
+              drhaoduong.com
+            </a>
+            <a href="https://loanle.online" target="_blank" rel="noopener" class="py-2.5 text-center rounded-xl bg-gold text-navy text-xs font-bold hover:bg-goldSoft transition">
+              loanle.online
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CỔNG KẾT NỐI 1-CHẠM -->
+    <section id="connect" class="max-w-5xl mx-auto px-4 sm:px-6 py-16 border-t border-gold/15 text-center">
+      <div class="glass rounded-3xl p-8 sm:p-12">
+        <span class="text-xs font-semibold tracking-[0.22em] text-gold uppercase">Kết Nối 1-Chạm</span>
+        <h2 class="font-serif text-2xl sm:text-4xl font-bold text-porcelain mt-2">Đồng Hành Cùng Cộng Đồng DRHAODUONG</h2>
+        <p class="mt-3 text-sm sm:text-base text-porcelain/75 max-w-xl mx-auto">
+          Nhận bài tâm sự mới, tài liệu khoa học kiểm chứng mỗi tuần và trao đổi cùng những người bạn đồng hành cùng tần số.
+        </p>
+
+        <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
+          <a href="https://t.me/drhaoduong_suckhoe40" target="_blank" rel="noopener" class="px-6 py-3.5 rounded-xl bg-gold text-navy font-bold text-sm hover:bg-goldSoft transition">
+            Telegram @drhaoduong_suckhoe40
+          </a>
+          <a href="https://www.skool.com/" target="_blank" rel="noopener" class="px-6 py-3.5 rounded-xl glass-light text-porcelain font-semibold text-sm hover:border-gold hover:text-gold transition">
+            Cộng Đồng Skool 35+
+          </a>
+          <a href="https://loanle.online" target="_blank" rel="noopener" class="px-6 py-3.5 rounded-xl glass-light text-porcelain font-semibold text-sm hover:border-gold hover:text-gold transition">
+            Gian Hàng Đặc Sản Sạch
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER & DISCLAIMER -->
+  <footer class="relative z-10 border-t border-gold/20 bg-navy/95 py-10 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto text-center space-y-4">
+      <div class="font-serif text-lg font-bold tracking-widest text-gold">DRHAODUONG</div>
+      <p class="text-xs text-porcelain/70 max-w-3xl mx-auto leading-relaxed">
+        <strong>Miễn trừ trách nhiệm y tế &amp; nội dung:</strong> Toàn bộ chia sẻ trên trang web này được biên soạn bởi <strong>DRHAODUONG</strong> nhằm mục đích cung cấp góc nhìn lối sống lành mạnh, tổng hợp tài liệu khoa học quốc tế tham khảo và kết nối giá trị thực. Nội dung không thay thế cho việc thăm khám, chẩn đoán hoặc tư vấn trực tiếp của bác sĩ chuyên khoa, và không đưa ra cam kết chữa khỏi bất kỳ bệnh lý nào.
+      </p>
+      <p class="text-xs text-porcelain/50">
+        © <span id="yearNow"></span> DRHAODUONG • Bảo toàn bởi GitHub Pages
+      </p>
+    </div>
+  </footer>
+
+  <!-- EBOOK MODAL -->
+  <div id="ebookModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/75 p-4 backdrop-blur-sm">
+    <div class="glass rounded-3xl max-w-lg w-full p-7 sm:p-8 relative border border-gold">
+      <button onclick="closeEbookModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-porcelain/10 text-porcelain hover:bg-gold hover:text-navy font-bold">✕</button>
+      <span class="text-xs font-bold tracking-widest text-gold uppercase">Quà Tặng Từ DRHAODUONG</span>
+      <h3 class="font-serif text-2xl font-bold text-porcelain mt-2">Ebook: Nhịp Sống Bền Lâu (10.388 Từ)</h3>
+      <p class="text-sm text-porcelain/80 mt-3 leading-relaxed">
+        Ấn bản gồm 10 chương tâm sự sâu sắc cho người cầm lái tuổi 35+, kèm thư viện 32+ đường dẫn khoa học kiểm chứng trực tiếp và trang miễn trừ trách nhiệm chuẩn mực.
+      </p>
+      <div class="mt-6 space-y-3">
+        <a href="https://t.me/drhaoduong_suckhoe40" target="_blank" rel="noopener" class="block w-full py-3.5 text-center rounded-xl bg-gold text-navy font-bold text-sm hover:bg-goldSoft transition">
+          Nhận File PDF / EPUB Qua Telegram @drhaoduong_suckhoe40
+        </a>
+        <a href="https://drhaoduong.com" target="_blank" rel="noopener" class="block w-full py-3 text-center rounded-xl border border-gold/40 text-porcelain text-sm font-semibold hover:border-gold transition">
+          Truy Cập Cổng Tri Thức drhaoduong.com
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    document.getElementById('yearNow').textContent = new Date().getFullYear();
+
+    // 1. Animated Counters
+    const counters = document.querySelectorAll('.counter');
+    const runCounter = (el) => {
+      const target = parseInt(el.dataset.target, 10);
+      const suffix = el.dataset.suffix || '';
+      let current = 0;
+      const step = Math.max(1, Math.ceil(target / 35));
+      const timer = setInterval(() => {
+        current += step;
+        if (current >= target) {
+          el.textContent = target + suffix;
+          clearInterval(timer);
+        } else {
+          el.textContent = current + suffix;
+        }
+      }, 28);
+    };
+    const obs = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting && !e.target.dataset.done) {
+          e.target.dataset.done = '1';
+          runCounter(e.target);
+        }
+      });
+    }, { threshold: 0.3 });
+    counters.forEach((c) => obs.observe(c));
+
+    // 2. Web Audio API Gentle Chime & 432Hz Tone
+    let audioCtx = null;
+    function getAudioCtx() {
+      if (!audioCtx) audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+      if (audioCtx.state === 'suspended') audioCtx.resume();
+      return audioCtx;
+    }
+    function playBellChime() {
+      try {
+        const ctx = getAudioCtx();
+        const osc = ctx.createOscillator();
+        const gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(528, ctx.currentTime);
+        osc.frequency.exponentialRampToValueAtTime(432, ctx.currentTime + 0.45);
+        gain.gain.setValueAtTime(0.08, ctx.currentTime);
+        gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.5);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start();
+        osc.stop(ctx.currentTime + 0.52);
+      } catch (_) {}
+    }
+
+    let toneOsc = null;
+    let toneGain = null;
+    function toggleHealingTone() {
+      const btn = document.getElementById('freqBtn');
+      if (toneOsc) {
+        toneOsc.stop();
+        toneOsc = null;
+        btn.textContent = '▶ Nghe Thử Tần Số 432Hz Trực Tiếp';
+        return;
+      }
+      const ctx = getAudioCtx();
+      toneOsc = ctx.createOscillator();
+      toneGain = ctx.createGain();
+      toneOsc.type = 'sine';
+      toneOsc.frequency.setValueAtTime(432, ctx.currentTime);
+      toneGain.gain.setValueAtTime(0.05, ctx.currentTime);
+      toneOsc.connect(toneGain);
+      toneGain.connect(ctx.destination);
+      toneOsc.start();
+      btn.textContent = '⏸ Tạm Dừng Âm Thanh 432Hz';
+    }
+
+    // 3. Flip Card Handler
+    function flipCard(scene) {
+      const card = scene.querySelector('.flip-card');
+      card.classList.toggle('is-flipped');
+      playBellChime();
+    }
+
+    // 4. 10 Domains Interactive Directory
+    const DOMAINS = [
+      { id: 1, name: 'Sức khỏe & Sinh lý Nam 35+', desc: 'Chăm sóc cỗ xe hạng sang từ đường ống mạch máu thông thoáng (Oxit Nitric - Nobel 1998), giấc ngủ theo nhịp sinh học (Nobel 2017) và tái tạo tế bào (Nobel 2016).' },
+      { id: 2, name: 'Xây dựng & Hạ tầng bền vững', desc: 'Ngôi nhà vững từ tầng móng khuất sau lớp đất, thông gió thuận tự nhiên theo chuẩn kiến trúc bền vững quốc tế để gia đình an tâm hàng chục năm.' },
+      { id: 3, name: 'Công nghệ & AI tự chủ', desc: 'Người quản gia thầm lặng đứng sau cánh gà, tự động hóa công việc lặp lại để chủ doanh nghiệp làm chủ hệ thống và thời gian của mình.' },
+      { id: 4, name: 'Giáo dục & Học liệu số', desc: 'Ngọn đèn soi sáng lối đi riêng giữa biển thông tin, chắt lọc tri thức có kiểm chứng thành câu chuyện đời thường dễ thấm.' },
+      { id: 5, name: 'Tài chính & Bảo toàn Gia sản', desc: 'Cái đập giữ nước mùa mưa cho đồng ruộng xanh qua mùa hạn — kỷ luật bảo toàn nền tảng dựa trên các công trình Nobel Kinh tế.' },
+      { id: 6, name: 'Không gian Sống Chữa lành', desc: 'Trạm dừng chân êm ả sau cánh cửa gỗ, kết hợp ánh sáng dịu và thiết kế sinh thái giúp nhịp thở chậm lại sau giờ làm việc.' },
+      { id: 7, name: 'Bất động sản Giá trị thực', desc: 'Mảnh đất thủy chung cắm rễ vào nơi có hạ tầng thật, pháp lý minh bạch và dòng người sinh sống thật qua nhiều thế hệ.' },
+      { id: 8, name: 'Nông sản Đặc sản sạch', desc: 'Hương nắng gió phù sa Miền Tây, Gò Công, Đồng Tháp: xoài sấy, mít sấy, sầu riêng, lạp xưởng thảo mộc Gò Công chỉ đóng gói chuẩn 500g minh bạch.' },
+      { id: 9, name: 'Du lịch Trải nghiệm sâu', desc: 'Chuyến tàu rời ga ồn ào để tìm lại nhịp đập nguyên bản giữa thiên nhiên, ứng dụng nghiên cứu tắm rừng giảm căng thẳng.' },
+      { id: 10, name: 'Nghệ thuật Bonsai & Cây cảnh', desc: 'Gốc bonsai đi qua nhiều mùa giông bão mà vẫn giữ dáng trầm mặc — nghi thức mười phút mỗi sáng giúp người cầm lái giữ tâm tĩnh tại.' }
+    ];
+
+    const gridEl = document.getElementById('domainGrid');
+    function selectDomain(id) {
+      const d = DOMAINS.find((x) => x.id === id) || DOMAINS[0];
+      document.getElementById('spotBadge').textContent = `Trụ cột ${String(d.id).padStart(2, '0')}/10`;
+      document.getElementById('spotTitle').textContent = d.name;
+      document.getElementById('spotDesc').textContent = d.desc;
+      document.querySelectorAll('.dom-btn').forEach((b) => {
+        const active = Number(b.dataset.id) === d.id;
+        b.className = active
+          ? 'dom-btn text-left p-3.5 rounded-xl bg-gold text-navy font-bold text-xs sm:text-sm transition shadow'
+          : 'dom-btn text-left p-3.5 rounded-xl bg-navy/60 border border-gold/20 text-porcelain/85 hover:border-gold text-xs sm:text-sm transition';
+      });
+    }
+    DOMAINS.forEach((d) => {
+      const btn = document.createElement('button');
+      btn.dataset.id = d.id;
+      btn.textContent = `${String(d.id).padStart(2, '0')}. ${d.name}`;
+      btn.onclick = () => { playBellChime(); selectDomain(d.id); };
+      gridEl.appendChild(btn);
+    });
+    selectDomain(1);
+
+    // 5. Vietnamese Web Speech API ("Đọc Trang Này")
+    let speaking = false;
+    function toggleReadPage() {
+      const statusEl = document.getElementById('speechStatus');
+      const labelEl = document.getElementById('speakLabel');
+      if (!('speechSynthesis' in window)) {
+        statusEl.textContent = 'Trình duyệt hiện tại chưa hỗ trợ giọng đọc tự động.';
+        statusEl.classList.remove('hidden');
+        return;
+      }
+      if (speaking) {
+        window.speechSynthesis.cancel();
+        speaking = false;
+        labelEl.textContent = 'Đọc Trang Này';
+        statusEl.classList.add('hidden');
+        return;
+      }
+      const txt = document.getElementById('storyText').innerText;
+      const utter = new SpeechSynthesisUtterance(txt);
+      const voices = window.speechSynthesis.getVoices();
+      const viVoice = voices.find((v) => v.lang && v.lang.toLowerCase().startsWith('vi'));
+      if (viVoice) utter.voice = viVoice;
+      utter.lang = 'vi-VN';
+      utter.rate = 0.95;
+      utter.onend = () => {
+        speaking = false;
+        labelEl.textContent = 'Đọc Trang Này';
+        statusEl.classList.add('hidden');
+      };
+      window.speechSynthesis.cancel();
+      window.speechSynthesis.speak(utter);
+      speaking = true;
+      labelEl.textContent = 'Dừng Đọc';
+      statusEl.textContent = viVoice ? `Đang đọc bằng giọng: ${viVoice.name}` : 'Đang đọc nội dung góc tâm sự...';
+      statusEl.classList.remove('hidden');
+    }
+
+    // 6. Download Real vCard (.vcf)
+    function downloadVCard() {
+      const vcf = [
+        'BEGIN:VCARD',
+        'VERSION:3.0',
+        'FN:DRHAODUONG',
+        'ORG:DRHAODUONG Ecosystem',
+        'TITLE:Tác giả & Nhà Kiến Tạo Nhịp Sống Bền Lâu',
+        'URL:https://drhaoduong.com',
+        'URL:https://loanle.online',
+        'NOTE:Telegram @drhaoduong_suckhoe40 | 10 Trụ cột Giá trị thực & Tài sản số',
+        'END:VCARD'
+      ].join('\r\n');
+      const blob = new Blob([vcf], { type: 'text/vcard;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'DRHAODUONG.vcf';
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      URL.revokeObjectURL(url);
+    }
+
+    // 7. Modal Controls
+    function openEbookModal() {
+      const m = document.getElementById('ebookModal');
+      m.classList.remove('hidden');
+      m.classList.add('flex');
+    }
+    function closeEbookModal() {
+      const m = document.getElementById('ebookModal');
+      m.classList.add('hidden');
+      m.classList.remove('flex');
+    }
+  </script>
+</body>
+</html>
