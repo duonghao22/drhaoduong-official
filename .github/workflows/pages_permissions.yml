@@ -1,0 +1,11 @@
+name: DRHAODUONG Pages Guard
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: test -f index.html && test -f assets/fonts/BeVietnamPro-Bold.ttf
