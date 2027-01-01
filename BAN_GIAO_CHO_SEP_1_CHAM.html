@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bàn Giao 1 Chạm — DRHAODUONG (01/01/2027)</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen p-4 sm:p-6">
+  <div class="max-w-5xl mx-auto space-y-5">
+    <!-- Header -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div class="space-y-1">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full font-semibold bg-[var(--primary)] text-[var(--primary-foreground)]">DRHAODUONG</span>
+          <span class="px-2.5 py-0.5 rounded-full font-medium border border-[var(--border)] text-[var(--success)]">QA SHA-256: PASS (0 lỗi từ cấm)</span>
+          <span class="text-[var(--muted-foreground)]">Thứ Sáu, 01/01/2027</span>
+        </div>
+        <h1 class="text-xl sm:text-2xl font-bold tracking-tight">Bàn Giao Cho Sếp 1 Chạm — Trục Chính 3: Cơ Lõi, Vùng Chậu & Năng Lượng</h1>
+        <p class="text-sm text-[var(--muted-foreground)]">10 nguồn PubMed/WHO kiểm chứng • Lịch khóa cứng 9 kênh (Video làm chuẩn — Bài viết đăng sau) • Tách riêng Tiếng Việt & US English</p>
+      </div>
+      <div class="flex flex-wrap gap-2 shrink-0">
+        <button id="btn-copy-all" class="px-3.5 py-2 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 transition cursor-pointer">Sao chép tóm tắt Telegram</button>
+      </div>
+    </header>
+
+    <!-- KPI Strip -->
+    <section class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4">
+        <div class="text-xs text-[var(--muted-foreground)]">Nguồn kiểm chứng (SHU)</div>
+        <div class="text-2xl font-bold mt-1">10 / 10</div>
+        <div class="text-xs text-[var(--success)] mt-0.5">PubMed • PMC • WHO</div>
+      </div>
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4">
+        <div class="text-xs text-[var(--muted-foreground)]">Kênh khóa cứng</div>
+        <div class="text-2xl font-bold mt-1">9 kênh</div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-0.5">8 Tiếng Việt • 1 US English</div>
+      </div>
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4">
+        <div class="text-xs text-[var(--muted-foreground)]">Kiểm toán từ cấm</div>
+        <div class="text-2xl font-bold mt-1 text-[var(--success)]">0 lỗi</div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-0.5">Unicode NFC • SHA-256</div>
+      </div>
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4">
+        <div class="text-xs text-[var(--muted-foreground)]">Tích lũy Ebook Chủ Nhật</div>
+        <div class="text-2xl font-bold mt-1">2 bản</div>
+        <div class="text-xs text-[var(--muted-foreground)] mt-0.5">VI riêng • EN (KDP 6×9) riêng</div>
+      </div>
+    </section>
+
+    <!-- Tabs -->
+    <nav class="flex gap-2 overflow-x-auto pb-1 border-b border-[var(--border)]" role="tablist">
+      <button data-tab="channels" class="tab-btn px-4 py-2 rounded-t-lg text-sm font-semibold border-b-2 border-[var(--primary)] text-[var(--foreground)] whitespace-nowrap cursor-pointer">Lịch 9 Kênh & Copy 1 Chạm</button>
+      <button data-tab="sources" class="tab-btn px-4 py-2 rounded-t-lg text-sm font-medium border-b-2 border-transparent text-[var(--muted-foreground)] hover:text-[var(--foreground)] whitespace-nowrap cursor-pointer">10 Nguồn NotebookLM</button>
+      <button data-tab="qa" class="tab-btn px-4 py-2 rounded-t-lg text-sm font-medium border-b-2 border-transparent text-[var(--muted-foreground)] hover:text-[var(--foreground)] whitespace-nowrap cursor-pointer">Chứng Chỉ QA & SHA-256</button>
+    </nav>
+
+    <!-- Tab 1: 9 Channels -->
+    <section id="tab-channels" class="space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2 text-xs text-[var(--muted-foreground)]">
+        <span>Quy tắc: Lấy giờ Video làm chuẩn — Bài viết luôn đăng sau tối thiểu 2–5 tiếng.</span>
+        <div class="flex gap-1.5">
+          <button data-lang="all" class="lang-filter px-2.5 py-1 rounded-md border border-[var(--border)] bg-[var(--secondary)] text-[var(--secondary-foreground)] font-medium cursor-pointer">Tất cả (9)</button>
+          <button data-lang="vi" class="lang-filter px-2.5 py-1 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer">🇻🇳 Tiếng Việt (8)</button>
+          <button data-lang="en" class="lang-filter px-2.5 py-1 rounded-md border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer">🇺🇸 US English (1)</button>
+        </div>
+      </div>
+      <div id="channel-list" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- Tab 2: 10 Verified Sources -->
+    <section id="tab-sources" class="hidden space-y-3">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h2 class="text-sm font-semibold">Kho Nguồn Sạch Google NotebookLM (Tầng SHU)</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">Tệp gốc: <code>00_NGUON_KIEM_CHUNG_NOTEBOOKLM_2027-01-01.md</code></p>
+        </div>
+        <span class="text-xs px-2.5 py-1 rounded-full border border-[var(--border)] text-[var(--success)]">Đã xác thực PubMed / PMC / WHO</span>
+      </div>
+      <div id="source-list" class="space-y-2.5"></div>
+    </section>
+
+    <!-- Tab 3: QA SHA-256 -->
+    <section id="tab-qa" class="hidden space-y-3">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2">
+          <h2 class="text-base font-semibold">Báo Cáo Kiểm Toán Kép (auto_qa_guard.py)</h2>
+          <span class="text-xs font-mono px-2.5 py-1 rounded-md bg-[var(--secondary)] text-[var(--success)]">STATUS: PASS</span>
+        </div>
+        <p class="text-xs text-[var(--muted-foreground)]">Đóng dấu SHA-256 sau chuẩn hóa Unicode NFC, xác minh 0 lỗi từ cấm, 0 ảo giác và tác giả duy nhất <code>DRHAODUONG</code>.</p>
+        <div class="overflow-x-auto">
+          <table class="w-full text-left text-xs border-collapse">
+            <thead>
+              <tr class="border-b border-[var(--border)] text-[var(--muted-foreground)]">
+                <th class="py-2 pr-3">Tệp xuất xưởng</th>
+                <th class="py-2 pr-3">Từ cấm</th>
+                <th class="py-2 pr-3">Unicode NFC</th>
+                <th class="py-2">Dấu vân tay SHA-256</th>
+              </tr>
+            </thead>
+            <tbody id="qa-table-body" class="divide-y divide-[var(--border)] font-mono"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-4 right-4 px-4 py-2.5 rounded-lg bg-[var(--primary)] text-[var(--primary-foreground)] text-xs font-semibold shadow-lg opacity-0 pointer-events-none transition-opacity duration-200">
+    Đã sao chép vào bộ nhớ tạm
+  </div>
+
+  <script>
+    const CHANNELS = [
+      {
+        id: 1, lang: 'vi', name: '1. Facebook Cá nhân',
+        videoTime: '06:30', postTime: '11:30',
+        videoLabel: 'Video Reels 60s', postLabel: 'Bài viết sạch link + First Comment',
+        videoText: 'Bạn có thấy lạ không? Bốn giờ chiều, họp chưa xong mà người đã rã rời, vùng thắt lưng nặng trĩu. Nghiên cứu trên PubMed (PMID: 25137367, 26747508) chỉ ra chỉ cần ngồi yên 3 tiếng, tốc độ dòng máu nuôi thân dưới tụt gần một nửa, độ giãn thành mạch giảm từ 7,1% xuống 2,8%. Cỗ xe đời người mà đường ống nhiên liệu bị gập 8 tiếng mỗi ngày thì máy làm sao bốc. Cứ 45 phút đứng dậy đi lại 3 phút, tập siết nhẹ cơ sàn chậu mỗi tối. Xem bình luận nhận sổ tay tự nhiên của DRHAODUONG.',
+        postText: 'Có một thứ đang âm thầm rút cạn phong độ đàn ông sau tuổi 35: chiếc ghế bàn giấy.\n\nTheo PubMed (PMID: 25137367 & 26747508), ngồi liên tục 3 giờ làm lực cắt dòng máu thân dưới tụt gần một nửa, khiến nội mô giảm tiết Nitric Oxide. Hãy nhìn cơ thể như cỗ xe đời người: đừng ép máy bằng giải pháp cấp tốc khi đường ống khung gầm đang bị chèn ép.\n\nThử nghiệm lâm sàng của Grace Dorey (PMID: 15527607; 16104916) ghi nhận rèn cơ sàn chậu 3–6 tháng giúp cải thiện rõ rệt bản lĩnh tự nhiên.\n\nXem First Comment để lưu phác đồ 3 bước (45–3, Sàn chậu 5s, Kháng lực chuẩn WHO). — DRHAODUONG'
+      },
+      {
+        id: 2, lang: 'vi', name: '2. Telegram VIP (@drhaoduong_suckhoe40)',
+        videoTime: '07:00', postTime: '20:30',
+        videoLabel: 'Video / Audio ngắn', postLabel: 'Bài phân tích sâu buổi tối',
+        videoText: 'Chào buổi sáng anh em VIP của DRHAODUONG. Nhắc nhẹ cho cỗ xe đời người tuổi 35+/40+: 3 giờ ngồi liên tục đủ làm độ giãn mạch thân dưới tụt hơn một nửa (PMID: 26747508). Hôm nay hãy đặt hẹn giờ 45 phút đứng dậy đi bộ 3 phút nhé. 20:30 tối mình gửi trọn bài tập sàn chậu chi tiết.',
+        postText: 'BẢN TIN TỐI VIP | BẢO DƯỠNG KHUNG GẦM VÙNG CHẬU\n- Ngồi 3 giờ: FMD giảm từ 7,1% còn 2,8% (PMID: 26747508).\n- Tập sàn chậu 3–6 tháng: tăng 6,74 điểm IIEF (PMID: 15527607).\n- Tập kháng lực 12 tuần: phục hồi enzyme nội tiết trong cơ (FASEB J, PMID: 24443372).\nỨng dụng 5 phút tối nay: Thở bụng 10 nhịp thả lỏng đáy chậu + 2 hiệp Cầu mông (12 lần) + 10 nhịp siết-thả sàn chậu 5 giây. — DRHAODUONG | drhaoduong.com'
+      },
+      {
+        id: 3, lang: 'vi', name: '3. Fanpage 1 (Chuyên gia Y khoa)',
+        videoTime: '07:30', postTime: '18:30',
+        videoLabel: 'Video Reels 60s', postLabel: 'Bài viết y chứng + First Comment',
+        videoText: 'Đàn ông ngồi văn phòng 8 tiếng/ngày đang đánh đổi điều gì? Med Sci Sports Exerc (PMID: 25137367) ghi nhận ngồi liền 3 giờ làm suy yếu nội mô động mạch thân dưới. BJU Int (PMID: 16104916) ghi nhận tập cơ sàn chậu hỗ trợ cải thiện bền vững sau 3–6 tháng. Xem phác đồ 3 bước dưới bình luận. — DRHAODUONG.',
+        postText: 'TẠI SAO CÀNG NGỒI NHIỀU, ĐÀN ÔNG TUỔI 40 CÀNG DỄ HỤT HƠI?\nNgồi bất động kéo dài làm giảm lực ma sát dòng chảy và tín hiệu Nitric Oxide nội mô (PMID: 26747508). WHO (PMID: 33239350) khuyến nghị cắt giảm thời gian ngồi và tập tăng sức mạnh nhóm cơ lớn 2 buổi/tuần, kết hợp tập sàn chậu (Physiotherapy, PMID: 30979506). Danh mục nguồn PubMed ở First Comment. — DRHAODUONG'
+      },
+      {
+        id: 4, lang: 'vi', name: '4. LinkedIn (Doanh nhân / C-Suite)',
+        videoTime: '08:30', postTime: '17:30',
+        videoLabel: 'Video ngắn 60s', postLabel: 'Bài viết 150–180 từ',
+        videoText: 'Tài sản đắt giá nhất của nhà lãnh đạo là sự tỉnh táo và sức bền lúc 5 giờ chiều. Nghiên cứu PMID: 25137367 cho thấy 3 giờ ngồi họp liên tục làm suy yếu độ đàn hồi động mạch thân dưới. Cứ 45 phút đứng dậy đi lại 3 phút là khoản đầu tư sinh lời cao nhất cho cỗ xe đời người. — DRHAODUONG.',
+        postText: 'Bước ra khỏi phòng họp lúc 5 giờ chiều, đầu óc vẫn đầy kế hoạch nhưng cơ thể đã cạn pin?\nỞ tuổi 35+/40+, nguyên nhân âm thầm thường đến từ 8–10 giờ ngồi bất động làm giảm lực dòng chảy nội mô (PMID: 25137367; 26747508).\n3 kỷ luật bảo dưỡng khung gầm cho lãnh đạo:\n1. Nhịp 45 phút ngồi – 3 phút đứng dậy vận động.\n2. Rèn cơ sàn chậu 10 phút/ngày (PMID: 15527607).\n3. 2 buổi kháng lực/tuần chuẩn WHO (PMID: 33239350).\n— DRHAODUONG | drhaoduong.com'
+      },
+      {
+        id: 5, lang: 'vi', name: '5. Threads',
+        videoTime: '12:00', postTime: '19:00',
+        videoLabel: 'Video ngắn', postLabel: 'Bài viết < 500 ký tự',
+        videoText: 'Trưa nay trước khi ăn, đừng ngồi lì xem điện thoại. Đứng dậy đi bộ chậm 5 phút nhé bạn. 3 tiếng ngồi sáng nay đã làm dòng máu thân dưới chậm gần một nửa (PMID: 26747508). — DRHAODUONG.',
+        postText: 'Đàn ông 40+ thường sợ tuổi tác, nhưng thứ làm hụt hơi nhanh hơn tuổi tác lại là 8 tiếng ngồi yên mỗi ngày.\n\nPubMed (PMID: 25137367) chỉ rõ: ngồi liền 3 giờ làm độ giãn mạch thân dưới tụt mạnh.\n\nĐừng ép cỗ xe đời người bằng giải pháp cấp tốc. Cứ 45 phút đứng dậy 3 phút + tập cơ sàn chậu 5 phút mỗi tối. — DRHAODUONG'
+      },
+      {
+        id: 6, lang: 'vi', name: '6. TikTok (Video dọc 9:16)',
+        videoTime: '18:30', postTime: '21:30',
+        videoLabel: 'Video chính 60s', postLabel: 'Carousel 6 slide',
+        videoText: 'Ngồi bàn giấy 8 tiếng/ngày đang làm gì với bản lĩnh đàn ông 40+? PubMed (PMID: 26747508): ngồi yên 3 tiếng khiến độ giãn mạch tụt từ 7,1% còn 2,8%. Làm ngay 3 việc miễn phí: nhịp 45–3, siết-thả sàn chậu 10 nhịp mỗi tối, tập cơ lõi 2 buổi/tuần. Quét mã QR trên màn hình nhận sổ tay của DRHAODUONG.',
+        postText: 'CAROUSEL 6 SLIDE:\n1. Tại sao 4 giờ chiều đàn ông 35+ hay hụt hơi?\n2. Ngồi 3 giờ làm tụt lực cắt dòng máu (PMID: 25137367; 26747508).\n3. Cỗ xe đời người cần thông đường ống, không ép ga cấp tốc.\n4. Sàn chậu & Kháng lực phục hồi tự nhiên (PMID: 15527607; 24443372).\n5. Quy tắc 45–3 tại bàn làm việc.\n6. Nhận sổ tay tại drhaoduong.com — DRHAODUONG.'
+      },
+      {
+        id: 7, lang: 'vi', name: '7. YouTube (Shorts & Tab Cộng đồng)',
+        videoTime: '19:00', postTime: '21:00',
+        videoLabel: 'Video Shorts 58s', postLabel: 'Khảo sát Tab Cộng đồng',
+        videoText: 'Chiếc ghế văn phòng êm ái có thể đang rút cạn năng lượng của bạn. 3 giờ ngồi yên làm tụt mạnh độ giãn nội mô mạch máu thân dưới (PMID: 25137367; 26747508). Tập cơ sàn chậu (PMID: 15527607) và quy tắc 45–3 giúp bảo dưỡng cỗ xe đời người bền bỉ không lệ thuộc thuốc cấp tốc. — DRHAODUONG.',
+        postText: 'Khảo sát tối Thứ Sáu cùng DRHAODUONG: Trung bình mỗi ngày bạn ngồi trước màn hình hoặc trên ô tô bao nhiêu tiếng?\nA. Dưới 4 tiếng | B. 4–7 tiếng | C. 8–10 tiếng | D. Trên 10 tiếng và hay hụt hơi cuối ngày.\n(Mẹo từ PMID 25137367: đứng dậy 3 phút sau mỗi 45 phút ngồi giúp bảo vệ nội mô mạch máu!)'
+      },
+      {
+        id: 8, lang: 'en', name: '8. Skool US (Vitality 35+ | DRHAODUONG)',
+        videoTime: '19:30 VN', postTime: '21:30 VN',
+        videoLabel: '60s Vertical Video (US English)', postLabel: 'Executive US English Post',
+        videoText: 'You ran the boardroom and still hit a wall by 4 PM. PubMed vascular studies (PMID: 25137367; 26747508) show 3 hours of uninterrupted sitting drops lower-limb arterial FMD from 7.1% to 2.8% and slows Nitric Oxide signaling. Think of your body as the flagship vehicle of your life: reinforce the chassis instead of relying on quick-fix pills. Run the 45-3 Rule and 10 breath-synced pelvic floor reps tonight. — DRHAODUONG.',
+        postText: 'FRIDAY DEEP DIVE: Unlocking Pelvic Circulation & Sustainable Energy Without Quick-Fix Pills.\n1. Core Mechanism: 3h sitting cuts shear rate nearly in half (PMID: 26747508) & slows Nitric Oxide (Nat Rev Urol, PMID: 31239541).\n2. Evidence: Pelvic floor conditioning improves natural function over 3–6 months (Dorey et al., PMID: 15527607); 12 weeks resistance training restores muscular steroidogenic enzymes (Sato et al., PMID: 24443372).\n3. Protocol: 45-3 Vascular Reset + 10 slow pelvic breath reps + 2x/week WHO strength sessions (PMID: 33239350). — DRHAODUONG | drhaoduong.com'
+      },
+      {
+        id: 9, lang: 'vi', name: '9. Fanpage 2 (Thương hiệu DRHAODUONG)',
+        videoTime: '20:00', postTime: '12:30',
+        videoLabel: 'Video Reels 60s', postLabel: 'Bài viết thương hiệu',
+        videoText: 'Bản lĩnh đàn ông tuổi 40 nằm ở cách bạn âm thầm chăm chút từng nền tảng nhỏ mỗi ngày. Y khoa hiện đại (Nature Reviews Urology, PMID: 31239541; WHO, PMID: 33239350) chỉ ra vận động có chủ đích đánh thức Nitric Oxide và bảo vệ sức bền dài hạn. Theo dõi DRHAODUONG để đồng hành mỗi tuần.',
+        postText: 'GIỮ SĨ DIỆN BẰNG SỰ HIỂU BIẾT, KHÔNG PHẢI BẰNG SỰ IM LẶNG.\nCơ thể bạn không hề "hỏng" — nó chỉ đang gửi tín hiệu nhắc bạn bảo dưỡng lại cỗ xe đời người sau nhiều năm ngồi bàn giấy. Giải phóng áp lực ngồi lâu (PMID: 25137367), đánh thức cơ sàn chậu (PMID: 15527607) và rèn kháng lực đều đặn (PMID: 24443372) là con đường tự chủ, bình an và bền vững. — DRHAODUONG | drhaoduong.com'
+      }
+    ];
+
+    const SOURCES = [
+      { id: 'PMID: 15527607', year: 2004, title: 'Dorey G. et al. — Randomised controlled trial of pelvic floor muscle exercises & biofeedback', url: 'https://pubmed.ncbi.nlm.nih.gov/15527607/', note: 'N=55; tăng 6,74 điểm IIEF sau 3 tháng (P=0,004); 40% về bình thường sau 6 tháng.' },
+      { id: 'PMID: 16104916', year: 2005, title: 'Dorey G. et al. (BJU Int) — Pelvic floor exercises for erectile dysfunction', url: 'https://pubmed.ncbi.nlm.nih.gov/16104916/', note: 'Đánh giá mù đôi RCT nhánh chéo; 40% phục hồi bình thường, 35,5% cải thiện rõ.' },
+      { id: 'PMID: 25137367', year: 2015, title: 'Thosar S.S. et al. (Med Sci Sports Exerc) — Prolonged sitting & breaks on endothelial function', url: 'https://pubmed.ncbi.nlm.nih.gov/25137367/', note: 'Ngồi 3 giờ làm giảm FMD động mạch đùi nông từ 4,72% xuống 0,52% (1h) và 2,2% (3h).' },
+      { id: 'PMID: 26747508', year: 2016, title: 'Restaino R.M., Padilla J. et al. (Am J Physiol) — Sitting-induced endothelial slowdown via shear stress', url: 'https://pubmed.ncbi.nlm.nih.gov/26747508/', note: 'Ngồi 3 giờ làm tốc độ lực cắt dòng chảy giảm 42,9 → 23,6 s⁻¹; FMD giảm 7,1% → 2,8%.' },
+      { id: 'PMID: 30979506', year: 2019, title: 'Physiotherapy Systematic Review — Pelvic floor muscle training in men', url: 'https://pubmed.ncbi.nlm.nih.gov/30979506/', note: 'PROSPERO CRD42016047261; tổng hợp 10 thử nghiệm lâm sàng bảo tồn không dùng thuốc.' },
+      { id: 'PMID: 31239541', year: 2019, title: 'Nature Reviews Urology — Physical activity mechanisms & Nitric Oxide synthase', url: 'https://pubmed.ncbi.nlm.nih.gov/31239541/', note: 'Tăng hoạt tính enzyme Nitric Oxide synthase, củng cố nội mô mạch máu và giảm stress.' },
+      { id: 'PMID: 30873650', year: 2019, title: 'Duca Y. et al. (Andrologia) — Physical activity and exercise clinical recommendations', url: 'https://pubmed.ncbi.nlm.nih.gov/30873650/', note: 'Ít vận động là yếu tố nguy cơ đảo ngược hàng đầu; kết hợp hiếu khí + kháng lực.' },
+      { id: 'PMID: 24443372', year: 2014, title: 'Sato K. et al. (FASEB J) — Resistance training restores muscle steroidogenesis in older men', url: 'https://pubmed.ncbi.nlm.nih.gov/24443372/', note: '12 tuần tập kháng lực phục hồi DHEA (432→682) & DHT (6,2→9,8 pg/µg) trong mô cơ.' },
+      { id: 'PMID: 33239350', year: 2020, title: 'Bull F.C. et al. / WHO — Global guidelines on physical activity and sedentary behaviour', url: 'https://pubmed.ncbi.nlm.nih.gov/33239350/', note: 'Khuyến nghị WHO: cắt giảm ngồi lâu + tập tăng sức mạnh nhóm cơ lớn ≥ 2 buổi/tuần.' },
+      { id: 'PMCID: PMC12700822', year: 2025, title: 'Sahin E. et al. — Pelvic physical therapy for male sexual disorders: narrative review', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC12700822/', note: 'Rà soát 26 công trình (14 RCT, 1993–2023) về phục hồi vùng chậu bảo tồn ở nam giới.' }
+    ];
+
+    const QA_FILES = [
+      { file: '00_NGUON_KIEM_CHUNG_NOTEBOOKLM_2027-01-01.md', violations: 0, nfc: 'PASS', sha: 'f4b6aac7f4c21ee1191f4f759415fd21076a37c86dee21f980a3d6ce2490c44e' },
+      { file: '01_LICH_DANG_9_KENH_2027-01-01.md', violations: 0, nfc: 'PASS', sha: '7f783a39572842e3f32bedb93d2f7ad2c9cc6fbcb7622ecd6e07658d0f8f38c6' },
+      { file: '02_CHUONG_EBOOK_TIENG_VIET_2027-01-01.md', violations: 0, nfc: 'PASS', sha: '3e6ac95c032ac6e95bea48c9e70bd90a2638186e1c7e96554702909d05ade3a7' },
+      { file: '03_EBOOK_CHAPTER_US_ENGLISH_2027-01-01.md', violations: 0, nfc: 'PASS', sha: '1a2323077253d960a4c2034e7d1837b0de747e1a0b74c9766c4e8b40c7e99580' },
+      { file: '04_MO_TA_SEO_6_SAN_QUOC_TE.md', violations: 0, nfc: 'PASS', sha: '70228bb9d3683dae153ed55fed353239f07e247723ec2946d2a29047ca2eac9d' }
+    ];
+
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg;
+      t.classList.remove('opacity-0');
+      setTimeout(() => t.classList.add('opacity-0'), 1800);
+    }
+
+    function copyText(text, label) {
+      navigator.clipboard.writeText(text).then(() => showToast('Đã sao chép: ' + label));
+    }
+
+    function renderChannels(filter = 'all') {
+      const root = document.getElementById('channel-list');
+      root.innerHTML = '';
+      CHANNELS.filter(c => filter === 'all' || c.lang === filter).forEach(c => {
+        const card = document.createElement('div');
+        card.className = 'bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 flex flex-col justify-between gap-3';
+        card.innerHTML = `
+          <div class="space-y-2.5">
+            <div class="flex items-start justify-between gap-2">
+              <h3 class="text-sm font-bold">${c.name}</h3>
+              <span class="text-xs px-2 py-0.5 rounded-md border border-[var(--border)] shrink-0">${c.lang === 'en' ? '🇺🇸 US EN' : '🇻🇳 VI'}</span>
+            </div>
+            <div class="grid grid-cols-2 gap-2 text-xs">
+              <div class="p-2 rounded-lg bg-[var(--secondary)]">
+                <div class="text-[var(--muted-foreground)]">🎬 Video [CHUẨN]</div>
+                <div class="font-bold mt-0.5">${c.videoTime}</div>
+                <div class="text-[var(--muted-foreground)] truncate">${c.videoLabel}</div>
+              </div>
+              <div class="p-2 rounded-lg border border-[var(--border)]">
+                <div class="text-[var(--muted-foreground)]">📝 Bài viết [SAU]</div>
+                <div class="font-bold mt-0.5">${c.postTime}</div>
+                <div class="text-[var(--muted-foreground)] truncate">${c.postLabel}</div>
+              </div>
+            </div>
+            <p class="text-xs text-[var(--muted-foreground)] line-clamp-3">${c.postText}</p>
+          </div>
+          <div class="flex gap-2 pt-2 border-t border-[var(--border)]">
+            <button class="copy-video flex-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 cursor-pointer">Copy Kịch Bản Video</button>
+            <button class="copy-post flex-1 px-2.5 py-1.5 rounded-lg text-xs font-semibold border border-[var(--border)] hover:bg-[var(--secondary)] cursor-pointer">Copy Bài Viết</button>
+          </div>
+        `;
+        card.querySelector('.copy-video').onclick = () => copyText(c.videoText, 'Video ' + c.name);
+        card.querySelector('.copy-post').onclick = () => copyText(c.postText, 'Bài viết ' + c.name);
+        root.appendChild(card);
+      });
+    }
+
+    function renderSources() {
+      const root = document.getElementById('source-list');
+      SOURCES.forEach((s, idx) => {
+        const el = document.createElement('div');
+        el.className = 'bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2';
+        el.innerHTML = `
+          <div class="space-y-1">
+            <div class="flex flex-wrap items-center gap-2 text-xs">
+              <span class="font-mono font-bold text-[var(--primary)]">#${idx + 1} ${s.id}</span>
+              <span class="text-[var(--muted-foreground)]">(${s.year})</span>
+            </div>
+            <div class="text-sm font-semibold">${s.title}</div>
+            <div class="text-xs text-[var(--muted-foreground)]">${s.note}</div>
+          </div>
+          <a href="${s.url}" target="_blank" rel="noopener" class="text-xs font-semibold text-[var(--link)] hover:underline shrink-0">Mở nguồn gốc ↗</a>
+        `;
+        root.appendChild(el);
+      });
+    }
+
+    function renderQA() {
+      const body = document.getElementById('qa-table-body');
+      QA_FILES.forEach(f => {
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td class="py-2 pr-3 font-sans font-medium">${f.file}</td>
+          <td class="py-2 pr-3 text-[var(--success)]">${f.violations} lỗi</td>
+          <td class="py-2 pr-3 text-[var(--success)]">${f.nfc}</td>
+          <td class="py-2 text-[var(--muted-foreground)] break-all">${f.sha}</td>
+        `;
+        body.appendChild(tr);
+      });
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.onclick = () => {
+        const target = btn.dataset.tab;
+        document.querySelectorAll('.tab-btn').forEach(b => {
+          b.classList.remove('border-[var(--primary)]', 'text-[var(--foreground)]', 'font-semibold');
+          b.classList.add('border-transparent', 'text-[var(--muted-foreground)]', 'font-medium');
+        });
+        btn.classList.add('border-[var(--primary)]', 'text-[var(--foreground)]', 'font-semibold');
+        btn.classList.remove('border-transparent', 'text-[var(--muted-foreground)]', 'font-medium');
+        ['channels', 'sources', 'qa'].forEach(id => {
+          document.getElementById('tab-' + id).classList.toggle('hidden', id !== target);
+        });
+      };
+    });
+
+    document.querySelectorAll('.lang-filter').forEach(btn => {
+      btn.onclick = () => {
+        document.querySelectorAll('.lang-filter').forEach(b => {
+          b.classList.remove('bg-[var(--secondary)]', 'text-[var(--secondary-foreground)]', 'font-medium');
+          b.classList.add('text-[var(--muted-foreground)]');
+        });
+        btn.classList.add('bg-[var(--secondary)]', 'text-[var(--secondary-foreground)]', 'font-medium');
+        btn.classList.remove('text-[var(--muted-foreground)]');
+        renderChannels(btn.dataset.lang);
+      };
+    });
+
+    document.getElementById('btn-copy-all').onclick = () => {
+      const summary = [
+        'BÁO CÁO NGHIỆM THU 01/01/2027 — DRHAODUONG',
+        'Trục Thứ Sáu: Cơ lõi, Vùng chậu & Năng lượng bền vững',
+        '- Nguồn kiểm chứng (SHU): 10 tài liệu PubMed/PMC/WHO (đã xuất tệp NotebookLM)',
+        '- Lịch cứng 9 kênh: Hoàn tất Video + Bài viết (8 Tiếng Việt + 1 Skool US English)',
+        '- Chương Ebook Chủ Nhật: Đã tách riêng bản Tiếng Việt & bản US English (KDP 6x9)',
+        '- QA Kép SHA-256: PASS (0 lỗi từ cấm, Unicode NFC đầy đủ)',
+        '- Cổng thông tin: https://drhaoduong.com'
+      ].join('\n');
+      copyText(summary, 'Tóm tắt báo cáo Telegram');
+    };
+
+    renderChannels('all');
+    renderSources();
+    renderQA();
+  </script>
+</body>
+</html>

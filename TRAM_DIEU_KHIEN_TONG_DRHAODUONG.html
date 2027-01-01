@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trạm Điều Khiển Tổng — DRHAODUONG</title>
+  <script src="https://www.gstatic.com/antigravity/web/dev/tailwindcss.min.js"></script>
+</head>
+<body class="bg-[var(--background)] text-[var(--foreground)] antialiased min-h-screen p-4 sm:p-6">
+  <div class="max-w-5xl mx-auto space-y-5">
+    <!-- Top Bar -->
+    <header class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+      <div class="space-y-1">
+        <div class="flex flex-wrap items-center gap-2 text-xs">
+          <span class="px-2.5 py-0.5 rounded-full font-bold bg-[var(--primary)] text-[var(--primary-foreground)]">TRẠM ĐIỀU KHIỂN TỔNG</span>
+          <span class="font-mono text-[var(--muted-foreground)]">DOC-BAN-TOI-THUONG-TOAN-NANG-2027</span>
+        </div>
+        <h1 class="text-xl sm:text-2xl font-bold">Hệ Sinh Thái 0 Đồng 24/7 — DRHAODUONG</h1>
+        <p class="text-xs sm:text-sm text-[var(--muted-foreground)]">Tác giả duy nhất: <strong>DRHAODUONG</strong> • Cổng thông tin: <code>drhaoduong.com</code> • Quy trình 3 tầng Shu – Ha – Ri</p>
+      </div>
+      <div class="text-right space-y-1 shrink-0">
+        <div class="text-xs text-[var(--muted-foreground)]">Chiến dịch Thu Data Pha 1 → Pha 2</div>
+        <div id="phase-badge" class="inline-block px-3 py-1 rounded-lg text-xs font-bold bg-[var(--secondary)] text-[var(--secondary-foreground)]">Pha 1: Ngày 1 / 14 — Tặng $0 thu Data</div>
+      </div>
+    </header>
+
+    <!-- Weekly 5-Domain Rotation Matrix -->
+    <section class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 space-y-3">
+      <div class="flex flex-wrap items-center justify-between gap-2">
+        <h2 class="text-base font-bold">Ma Trận Xoay Vòng 5 Lĩnh Vực (Ưu Tiên Sức Khỏe 3 Buổi/Tuần)</h2>
+        <span class="text-xs text-[var(--muted-foreground)]">Tự kích hoạt 03:00 sáng VN • Báo cáo trước 05:00</span>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+        <div class="p-3 rounded-lg border border-[var(--border)] space-y-1">
+          <div class="font-bold">Thứ Hai • Trục Chính 1</div>
+          <div class="text-[var(--muted-foreground)]">Sức khỏe & Sinh lý nam 35+/40+: Nội mô mạch máu & Nitric Oxide.</div>
+        </div>
+        <div class="p-3 rounded-lg border border-[var(--border)] space-y-1">
+          <div class="font-bold">Thứ Ba • Xã Hội & Sự Nghiệp</div>
+          <div class="text-[var(--muted-foreground)]">Ngoài mặt thành đạt, bên trong kiệt sức & giữ phong độ trước đối tác.</div>
+        </div>
+        <div class="p-3 rounded-lg border border-[var(--border)] space-y-1">
+          <div class="font-bold">Thứ Tư • Trục Chính 2</div>
+          <div class="text-[var(--muted-foreground)]">Giấc ngủ, Cortisol & Mỡ nội tạng: thức giấc 2h–4h sáng, vòng bụng.</div>
+        </div>
+        <div class="p-3 rounded-lg border border-[var(--border)] space-y-1">
+          <div class="font-bold">Thứ Năm • Hôn Nhân & Gia Đình</div>
+          <div class="text-[var(--muted-foreground)]">Khoảng cách vợ chồng, im lặng vì sĩ diện, giữ vững chỗ dựa gia đình.</div>
+        </div>
+        <div class="p-3 rounded-lg border-2 border-[var(--primary)] bg-[var(--secondary)] space-y-1">
+          <div class="flex items-center justify-between">
+            <span class="font-bold">Thứ Sáu • Trục Chính 3</span>
+            <span class="px-1.5 py-0.5 rounded bg-[var(--primary)] text-[var(--primary-foreground)] font-bold">HÔM NAY</span>
+          </div>
+          <div class="text-[var(--foreground)]">Cơ lõi, Vùng chậu & Năng lượng bền vững: ngồi bàn giấy chèn ép tuần hoàn.</div>
+        </div>
+        <div class="p-3 rounded-lg border border-[var(--border)] space-y-1">
+          <div class="font-bold">Thứ Bảy • Tài Sản & Tự Chủ</div>
+          <div class="text-[var(--muted-foreground)]">Tự động hóa công việc tinh gọn để có thời gian bảo dưỡng thân thể.</div>
+        </div>
+        <div class="p-3 rounded-lg border border-[var(--border)] sm:col-span-2 space-y-1">
+          <div class="font-bold">Chủ Nhật • Đóng Gói 02 Ebook Đơn Ngữ Tách Biệt</div>
+          <div class="text-[var(--muted-foreground)]">Gom bài trong tuần thành 2 cuốn độc lập (5–7 chương, 10.000–12.000 từ/cuốn): 🇻🇳 Tiếng Việt (Gumroad/Payhip/Telegram) & 🇺🇸 US Executive English (Amazon KDP 6×9, Google Play Books, Kobo, Skool).</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual-Language VIP Data Capture Gate (Strictly Separated) -->
+    <section class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-5 space-y-4">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 border-b border-[var(--border)] pb-3">
+        <div>
+          <h2 class="text-base font-bold">Cổng Thu Data VIP 4 Trường — Tách Biệt Tuyệt Đối 2 Ngôn Ngữ</h2>
+          <p class="text-xs text-[var(--muted-foreground)]">Kết nối Google Apps Script miễn phí (không lộ Bot Token Telegram trong HTML) • Tự đếm ngược Pha 1 (14 ngày $0) → Pha 2 (Ngày 15)</p>
+        </div>
+        <div class="flex gap-2 shrink-0">
+          <button id="gate-vi" class="px-3 py-1.5 rounded-lg text-xs font-bold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer">🇻🇳 TIẾNG VIỆT</button>
+          <button id="gate-en" class="px-3 py-1.5 rounded-lg text-xs font-bold border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer">🇺🇸 ENGLISH (US)</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-5 items-start">
+        <div class="space-y-3">
+          <h3 id="gate-title" class="text-lg font-bold">Nhận Sổ Tay Bảo Dưỡng Vùng Chậu & Cơ Lõi ($0 — Pha 1)</h3>
+          <p id="gate-desc" class="text-xs text-[var(--muted-foreground)] leading-relaxed">
+            Dành riêng cho nam giới 35+/40+ muốn phục hồi tuần hoàn và năng lượng cuối ngày theo 10 tài liệu y khoa kiểm chứng (PubMed/WHO), không lệ thuộc giải pháp cấp tốc. Tác giả: DRHAODUONG.
+          </p>
+          <div class="p-3 rounded-lg bg-[var(--secondary)] text-xs space-y-1">
+            <div class="font-semibold" id="gate-countdown-label">Đếm ngược Pha 1 (Tặng $0 thu Data):</div>
+            <div id="gate-countdown" class="font-mono text-sm font-bold text-[var(--primary)]">Còn 13 ngày 12 giờ trước khi chuyển Pha 2 (Mở bán Ngày 15)</div>
+          </div>
+          <div class="text-xs text-[var(--muted-foreground)]" id="gate-disclaimer">
+            Miễn trừ y tế: Nội dung phục vụ giáo dục sức khỏe dựa trên tài liệu khoa học, không thay thế thăm khám bác sĩ chuyên khoa.
+          </div>
+        </div>
+
+        <form id="vip-form" class="space-y-3 bg-[var(--background)] border border-[var(--border)] rounded-xl p-4">
+          <div>
+            <label id="lbl-name" class="block text-xs font-medium mb-1">Họ và tên</label>
+            <input required type="text" id="inp-name" placeholder="Nguyễn Văn A" class="w-full px-3 py-2 rounded-lg text-xs bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]" />
+          </div>
+          <div>
+            <label id="lbl-email" class="block text-xs font-medium mb-1">Email nhận Ebook</label>
+            <input required type="email" id="inp-email" placeholder="ban@domain.com" class="w-full px-3 py-2 rounded-lg text-xs bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]" />
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label id="lbl-phone" class="block text-xs font-medium mb-1">Số điện thoại / WhatsApp</label>
+              <input required type="tel" id="inp-phone" placeholder="+84 9xx xxx xxx" class="w-full px-3 py-2 rounded-lg text-xs bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]" />
+            </div>
+            <div>
+              <label id="lbl-country" class="block text-xs font-medium mb-1">Quốc gia</label>
+              <input required type="text" id="inp-country" value="Việt Nam" class="w-full px-3 py-2 rounded-lg text-xs bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]" />
+            </div>
+          </div>
+          <button type="submit" id="btn-submit" class="w-full py-2.5 rounded-lg text-xs font-bold bg-[var(--primary)] text-[var(--primary-foreground)] hover:opacity-90 cursor-pointer">Gửi Đăng Ký Nhận Sổ Tay Miễn Phí ($0)</button>
+          <p id="form-feedback" class="text-xs text-[var(--success)] hidden"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Infrastructure & Remote Control Status -->
+    <section class="grid grid-cols-1 md:grid-cols-3 gap-4 text-xs">
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2">
+        <div class="font-bold text-sm">☁️ Chạy Ngầm 24/7 (0 Đồng)</div>
+        <ul class="space-y-1 text-[var(--muted-foreground)] list-disc list-inside">
+          <li>GitHub Actions: <code>drhaoduong_before_5am.yml</code> (<code>0 20 * * *</code> UTC = 03:00 VN)</li>
+          <li>GitHub Pages: <code>duonghao22.github.io</code></li>
+          <li>Task Scheduler: <code>DRHAODUONG_AUTOPILOT_03AM</code></li>
+        </ul>
+      </div>
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2">
+        <div class="font-bold text-sm">📱 Điều Khiển Bằng iPhone 17</div>
+        <ul class="space-y-1 text-[var(--muted-foreground)] list-disc list-inside">
+          <li>Tách riêng luồng: Chrome Remote Desktop khi cần thao tác màn hình laptop</li>
+          <li>Telegram Bot 2 chiều: <code>@drhaoduong_swarm_bot</code></li>
+          <li>Báo cáo trước 05:00 về <code>@drhaoduong_suckhoe40</code></li>
+        </ul>
+      </div>
+      <div class="bg-[var(--card)] border border-[var(--border)] rounded-xl p-4 space-y-2">
+        <div class="font-bold text-sm">💻 Đồng Bộ 1 Chạm Nhiều Laptop</div>
+        <ul class="space-y-1 text-[var(--muted-foreground)] list-disc list-inside">
+          <li>Tệp <code>DONG_BO_VE_LAPTOP_MOI_1_CHAM.bat</code> đã xuất sẵn</li>
+          <li>Hợp nhất kho <code>duonghao22</code> không tạo dự án rời rạc</li>
+          <li>Bộ não xoay vòng <code>ai_router.py</code> + <code>auto_qa_guard.py</code></li>
+        </ul>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const COPY = {
+      vi: {
+        title: 'Nhận Sổ Tay Bảo Dưỡng Vùng Chậu & Cơ Lõi ($0 — Pha 1)',
+        desc: 'Dành riêng cho nam giới 35+/40+ muốn phục hồi tuần hoàn và năng lượng cuối ngày theo 10 tài liệu y khoa kiểm chứng (PubMed/WHO), không lệ thuộc giải pháp cấp tốc. Tác giả: DRHAODUONG.',
+        cdLabel: 'Đếm ngược Pha 1 (Tặng $0 thu Data):',
+        cdVal: 'Còn 13 ngày 12 giờ trước khi chuyển Pha 2 (Mở bán Ngày 15)',
+        disclaimer: 'Miễn trừ y tế: Nội dung phục vụ giáo dục sức khỏe dựa trên tài liệu khoa học, không thay thế thăm khám bác sĩ chuyên khoa.',
+        name: 'Họ và tên', email: 'Email nhận Ebook', phone: 'Số điện thoại / WhatsApp', country: 'Quốc gia',
+        countryVal: 'Việt Nam', btn: 'Gửi Đăng Ký Nhận Sổ Tay Miễn Phí ($0)',
+        ok: 'Bản xem trước hợp lệ! Gắn URL Google Apps Script của bạn vào thuộc tính data-endpoint để tự lưu Google Sheets, gửi Email và báo Telegram an toàn (không lộ Token).'
+      },
+      en: {
+        title: 'Get The Desk-Bound Vitality Reset Handbook ($0 — Phase 1)',
+        desc: 'Built for driven men 35+ seeking drug-free pelvic circulation, core resilience, and steady afternoon stamina grounded in 10 peer-reviewed PubMed & WHO sources. Author: DRHAODUONG.',
+        cdLabel: 'Phase 1 Countdown ($0 Data Capture):',
+        cdVal: '13 days 12 hours remaining before Phase 2 Paid Launch (Day 15)',
+        disclaimer: 'Medical disclaimer: Created strictly for science-backed health education and does not replace consultation with a licensed physician.',
+        name: 'Full Name', email: 'Email Address', phone: 'Phone / WhatsApp', country: 'Country',
+        countryVal: 'United States', btn: 'Claim Free US English Handbook ($0)',
+        ok: 'Preview validated! Connect your Google Apps Script Web App URL to save directly to Google Sheets, email the handbook, and notify Telegram safely with zero exposed tokens.'
+      }
+    };
+
+    let currentLang = 'vi';
+    function setGateLang(lang) {
+      currentLang = lang;
+      const c = COPY[lang];
+      document.getElementById('gate-title').textContent = c.title;
+      document.getElementById('gate-desc').textContent = c.desc;
+      document.getElementById('gate-countdown-label').textContent = c.cdLabel;
+      document.getElementById('gate-countdown').textContent = c.cdVal;
+      document.getElementById('gate-disclaimer').textContent = c.disclaimer;
+      document.getElementById('lbl-name').textContent = c.name;
+      document.getElementById('lbl-email').textContent = c.email;
+      document.getElementById('lbl-phone').textContent = c.phone;
+      document.getElementById('lbl-country').textContent = c.country;
+      document.getElementById('inp-country').value = c.countryVal;
+      document.getElementById('btn-submit').textContent = c.btn;
+      document.getElementById('form-feedback').classList.add('hidden');
+
+      const viBtn = document.getElementById('gate-vi');
+      const enBtn = document.getElementById('gate-en');
+      if (lang === 'vi') {
+        viBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer';
+        enBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-bold border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer';
+      } else {
+        enBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-bold bg-[var(--primary)] text-[var(--primary-foreground)] cursor-pointer';
+        viBtn.className = 'px-3 py-1.5 rounded-lg text-xs font-bold border border-[var(--border)] text-[var(--muted-foreground)] cursor-pointer';
+      }
+    }
+
+    document.getElementById('gate-vi').onclick = () => setGateLang('vi');
+    document.getElementById('gate-en').onclick = () => setGateLang('en');
+    document.getElementById('vip-form').onsubmit = (e) => {
+      e.preventDefault();
+      const fb = document.getElementById('form-feedback');
+      fb.textContent = COPY[currentLang].ok;
+      fb.classList.remove('hidden');
+    };
+  </script>
+</body>
+</html>
