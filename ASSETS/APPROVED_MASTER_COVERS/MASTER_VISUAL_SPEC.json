@@ -1,0 +1,24 @@
+{
+  "author": "DRHAODUONG",
+  "portal": "drhaoduong.com",
+  "status": "LOCKED_PERMANENT_VISUAL_STANDARD",
+  "brand_palette": {
+    "navy": "#091E36",
+    "teal": "#0D9488",
+    "gold": "#C59B27"
+  },
+  "face_identity_lock": {
+    "rule": "Giữ nguyên khuôn mặt thật đã duyệt của DRHAODUONG (tinh chỉnh trẻ trung, bớt nếp nhăn tự nhiên, giữ đúng kính và thần thái gốc). Tuyệt đối không dùng vòng tròn trống.",
+    "ring_text_rule": "Chữ 'DRHAODUONG' (bản Tiếng Anh) hoặc 'CHÂN DUNG DRHAODUONG' (bản Tiếng Việt) luôn uốn cong nằm gọn bên trong khung tròn viền vàng kim (#C59B27)."
+  },
+  "theme_outfit_rules": {
+    "medical_health": "Áo blouse trắng (Y khoa / Sức khỏe — Thứ Hai, Thứ Tư, Fanpage Y khoa, ấn phẩm y chứng PubMed/WHO)",
+    "business_social": "Áo vest lịch lãm (Xã hội / Sự nghiệp / Doanh nhân / Tài sản — Thứ Ba, Thứ Bảy, LinkedIn, Gumroad/Executive)",
+    "core_pelvic_energy": "Đồ vận động gọn gàng (Cơ lõi / Vùng chậu / Năng lượng bền vững — Thứ Sáu, Video thực hành)"
+  },
+  "approved_master_covers": {
+    "kdp_1600x2560": "ASSETS/APPROVED_MASTER_COVERS/MASTER_COVER_EN_KDP_1600x2560.jpg",
+    "gumroad_1280x720": "ASSETS/APPROVED_MASTER_COVERS/MASTER_COVER_VI_GUMROAD_1280x720.png",
+    "thumbnail_600x600": "ASSETS/APPROVED_MASTER_COVERS/MASTER_COVER_THUMBNAIL_600x600.jpg"
+  }
+}

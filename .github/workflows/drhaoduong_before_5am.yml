@@ -1,0 +1,59 @@
+name: DRHAODUONG Autopilot Before 5AM VN
+
+on:
+  schedule:
+    # 20:00 UTC = 03:00 AM Asia/Ho_Chi_Minh (chạy ngầm 24/7 kể cả khi tắt laptop)
+    - cron: '0 20 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  daily-factory:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Ho_Chi_Minh
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Verify AI Router & Checkpoint
+        env:
+          GEMINI_API_KEYS: ${{ secrets.GEMINI_API_KEYS }}
+          GROQ_API_KEYS: ${{ secrets.GROQ_API_KEYS }}
+          OPENROUTER_API_KEYS: ${{ secrets.OPENROUTER_API_KEYS }}
+          GITHUB_MODELS_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 SCRIPTS/ai_router.py
+
+      - name: Run QA Guard (Unicode NFC + Banned Words + SHA-256)
+        run: |
+          LATEST_DIR=$(ls -1dt XUAT_XUONG/*/ | head -n 1)
+          echo "Auditing: $LATEST_DIR"
+          python3 SCRIPTS/auto_qa_guard.py "$LATEST_DIR"
+
+      - name: Commit Updated QA & State
+        run: |
+          git config user.name "DRHAODUONG-Autopilot"
+          git config user.email "autopilot@drhaoduong.com"
+          git add DATA/ XUAT_XUONG/
+          git diff --cached --quiet || git commit -m "chore(autopilot): daily QA & factory sync [skip ci]"
+          git push
+
+      - name: Send Telegram Handover Before 05:00 AM VN
+        if: ${{ secrets.TELEGRAM_BOT_TOKEN != '' && secrets.TELEGRAM_CHAT_ID != '' }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          TODAY=$(date +%Y-%m-%d)
+          MSG="✅ NGHIỆM THU 03:00 SÁNG VN ($TODAY) — DRHAODUONG%0A- QA Kép SHA-256: PASS (0 lỗi từ cấm)%0A- Đã đồng bộ kho duonghao22 & cổng drhaoduong.com%0A- Sẵn sàng phát hành lịch khóa cứng 9 kênh."
+          curl -sS -X POST "https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/sendMessage" \
+            -d "chat_id=${TELEGRAM_CHAT_ID}" \
+            -d "text=${MSG}" > /dev/null

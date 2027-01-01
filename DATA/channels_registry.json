@@ -1,0 +1,90 @@
+{
+  "author": "DRHAODUONG",
+  "portal": "drhaoduong.com",
+  "version": "DOC-BAN-TOI-THUONG-TOAN-NANG-2027",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "rule": "VIDEO_FIRST_POST_LATER_MIN_2_TO_5_HOURS",
+  "channels": [
+    {
+      "id": 1,
+      "name": "Facebook Cá nhân",
+      "language": "vi",
+      "video_format": "Video Reels 60s",
+      "video_time": "06:30",
+      "post_format": "Bài viết sạch link + First Comment phác đồ 3 bước",
+      "post_time": "11:30"
+    },
+    {
+      "id": 2,
+      "name": "Telegram VIP (@drhaoduong_suckhoe40)",
+      "language": "vi",
+      "video_format": "Video / Audio ngắn",
+      "video_time": "07:00",
+      "post_format": "Bài viết phân tích sâu",
+      "post_time": "20:30"
+    },
+    {
+      "id": 3,
+      "name": "Fanpage 1 (Chuyên gia Y khoa)",
+      "language": "vi",
+      "video_format": "Video Reels 60s",
+      "video_time": "07:30",
+      "post_format": "Bài viết sạch link + First Comment",
+      "post_time": "18:30"
+    },
+    {
+      "id": 4,
+      "name": "LinkedIn (Doanh nhân / C-Suite)",
+      "language": "vi",
+      "video_format": "Video ngắn 60s",
+      "video_time": "08:30",
+      "post_format": "Bài viết 150-180 từ",
+      "post_time": "17:30"
+    },
+    {
+      "id": 5,
+      "name": "Threads",
+      "language": "vi",
+      "video_format": "Video ngắn",
+      "video_time": "12:00",
+      "post_format": "Bài viết dưới 500 ký tự",
+      "post_time": "19:00"
+    },
+    {
+      "id": 6,
+      "name": "TikTok (Video dọc 9:16)",
+      "language": "vi",
+      "video_format": "Video chính 60s",
+      "video_time": "18:30",
+      "post_format": "Bài viết / Ảnh trượt Carousel",
+      "post_time": "21:30"
+    },
+    {
+      "id": 7,
+      "name": "YouTube (Shorts & Tab Cộng đồng)",
+      "language": "vi",
+      "video_format": "Video Shorts 58s",
+      "video_time": "19:00",
+      "post_format": "Bài đăng Tab Cộng đồng",
+      "post_time": "21:00"
+    },
+    {
+      "id": 8,
+      "name": "Skool Mỹ (Vitality 35+ | DRHAODUONG)",
+      "language": "en-US",
+      "video_format": "60s Vertical Video (US English)",
+      "video_time": "19:30",
+      "post_format": "Executive US English Post",
+      "post_time": "21:30"
+    },
+    {
+      "id": 9,
+      "name": "Fanpage 2 (Thương hiệu DRHAODUONG)",
+      "language": "vi",
+      "video_format": "Video Reels 60s",
+      "video_time": "20:00",
+      "post_format": "Bài viết thương hiệu (12:30 cùng ngày hoặc 06:30 hôm sau)",
+      "post_time": "12:30"
+    }
+  ]
+}
