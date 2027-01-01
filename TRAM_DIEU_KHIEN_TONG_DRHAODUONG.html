@@ -109,7 +109,7 @@
           </div>
         </div>
 
-        <form id="vip-form" class="space-y-3 bg-[var(--background)] border border-[var(--border)] rounded-xl p-4">
+        <form id="vip-form" data-endpoint="" class="space-y-3 bg-[var(--background)] border border-[var(--border)] rounded-xl p-4">
           <div>
             <label id="lbl-name" class="block text-xs font-medium mb-1">Họ và tên</label>
             <input required type="text" id="inp-name" placeholder="Nguyễn Văn A" class="w-full px-3 py-2 rounded-lg text-xs bg-[var(--card)] border border-[var(--border)] text-[var(--foreground)]" />
@@ -140,7 +140,7 @@
         <div class="font-bold text-sm">☁️ Chạy Ngầm 24/7 (0 Đồng)</div>
         <ul class="space-y-1 text-[var(--muted-foreground)] list-disc list-inside">
           <li>GitHub Actions: <code>drhaoduong_before_5am.yml</code> (<code>0 20 * * *</code> UTC = 03:00 VN)</li>
-          <li>GitHub Pages: <code>duonghao22.github.io</code></li>
+          <li>GitHub Pages: <code>duonghao22.github.io/drhaoduong-official</code></li>
           <li>Task Scheduler: <code>DRHAODUONG_AUTOPILOT_03AM</code></li>
         </ul>
       </div>
@@ -172,8 +172,10 @@
         cdVal: 'Còn 13 ngày 12 giờ trước khi chuyển Pha 2 (Mở bán Ngày 15)',
         disclaimer: 'Miễn trừ y tế: Nội dung phục vụ giáo dục sức khỏe dựa trên tài liệu khoa học, không thay thế thăm khám bác sĩ chuyên khoa.',
         name: 'Họ và tên', email: 'Email nhận Ebook', phone: 'Số điện thoại / WhatsApp', country: 'Quốc gia',
-        countryVal: 'Việt Nam', btn: 'Gửi Đăng Ký Nhận Sổ Tay Miễn Phí ($0)',
-        ok: 'Bản xem trước hợp lệ! Gắn URL Google Apps Script của bạn vào thuộc tính data-endpoint để tự lưu Google Sheets, gửi Email và báo Telegram an toàn (không lộ Token).'
+        countryVal: 'Việt Nam', btn: 'Gửi Đăng Ký Nhận Sổ Tay Miễn Phí ($0)', sending: 'Đang gửi dữ liệu bảo mật...',
+        sentLive: 'Đăng ký thành công! Hệ thống đã lưu thông tin và gửi quà tặng về Email của bạn.',
+        errLive: 'Có lỗi kết nối tạm thời, vui lòng thử lại sau ít giây.',
+        ok: 'Biểu mẫu đã sẵn sàng! Hãy gắn đường link Google Apps Script (/exec) vào thuộc tính data-endpoint để bật tự động lưu Google Sheets & báo Telegram.'
       },
       en: {
         title: 'Get The Desk-Bound Vitality Reset Handbook ($0 — Phase 1)',
@@ -182,8 +184,10 @@
         cdVal: '13 days 12 hours remaining before Phase 2 Paid Launch (Day 15)',
         disclaimer: 'Medical disclaimer: Created strictly for science-backed health education and does not replace consultation with a licensed physician.',
         name: 'Full Name', email: 'Email Address', phone: 'Phone / WhatsApp', country: 'Country',
-        countryVal: 'United States', btn: 'Claim Free US English Handbook ($0)',
-        ok: 'Preview validated! Connect your Google Apps Script Web App URL to save directly to Google Sheets, email the handbook, and notify Telegram safely with zero exposed tokens.'
+        countryVal: 'United States', btn: 'Claim Free US English Handbook ($0)', sending: 'Submitting securely...',
+        sentLive: 'Success! Your details have been recorded and your handbook is on the way to your email.',
+        errLive: 'Temporary connection issue—please try again in a moment.',
+        ok: 'Form ready! Attach your Google Apps Script (/exec) URL to data-endpoint to enable live Google Sheets storage & Telegram notifications.'
       }
     };
 
@@ -217,11 +221,56 @@
 
     document.getElementById('gate-vi').onclick = () => setGateLang('vi');
     document.getElementById('gate-en').onclick = () => setGateLang('en');
-    document.getElementById('vip-form').onsubmit = (e) => {
+    document.getElementById('vip-form').onsubmit = async (e) => {
       e.preventDefault();
+      const form = e.currentTarget;
+      const endpoint = (form.dataset.endpoint || '').trim();
       const fb = document.getElementById('form-feedback');
-      fb.textContent = COPY[currentLang].ok;
-      fb.classList.remove('hidden');
+      const btn = document.getElementById('btn-submit');
+      const c = COPY[currentLang];
+
+      if (!endpoint) {
+        fb.textContent = c.ok;
+        fb.classList.remove('hidden');
+        return;
+      }
+
+      const fullName = document.getElementById('inp-name').value.trim();
+      const email = document.getElementById('inp-email').value.trim();
+      const phone = document.getElementById('inp-phone').value.trim();
+      const country = document.getElementById('inp-country').value.trim();
+      const payload = {
+        thoiGian: new Date().toLocaleString('vi-VN'),
+        lang: currentLang,
+        full_name: fullName,
+        hoTen: fullName,
+        email: email,
+        phone_whatsapp: phone,
+        sdtZalo: phone,
+        country: country,
+        quocGia: country
+      };
+
+      btn.disabled = true;
+      btn.textContent = c.sending;
+      try {
+        await fetch(endpoint, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(payload)
+        });
+        fb.textContent = c.sentLive;
+        fb.classList.remove('hidden');
+        form.reset();
+        document.getElementById('inp-country').value = c.countryVal;
+      } catch (err) {
+        fb.textContent = c.errLive;
+        fb.classList.remove('hidden');
+      } finally {
+        btn.disabled = false;
+        btn.textContent = c.btn;
+      }
     };
   </script>
 </body>
