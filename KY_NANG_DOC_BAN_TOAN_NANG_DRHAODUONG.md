@@ -103,7 +103,14 @@ Mỗi ngày `03:00` sáng, tự kiểm tra thứ trong tuần → săn **5–10 
 3. **Đóng gói xuất xưởng vào `C:\DRHAODUONG_GUMROAD_FACTORY\XUAT_XUONG\[CHU_DE]\`:**
    - `00_NGUON_KIEM_CHUNG_NOTEBOOKLM_[NGAY].md` (5–10 tài liệu kiểm chứng lưu vĩnh viễn trong NotebookLM).
    - **02 bộ Ebook đơn ngữ độc lập:** Tiếng Việt (HTML + PDF) & Tiếng Anh chuẩn Mỹ (HTML + PDF `6x9 inches` chuẩn Amazon KDP), có trang bìa 3 màu (`#091E36`, `#0D9488`, `#C59B27`, chân dung thật `DRHAODUONG`), Lời mở đầu, Miễn trừ y tế, 5–7 chương, Tổng kết & Danh mục nguồn kiểm chứng.
-   - **03 ảnh bìa sắc nét:** `1600x2560` (KDP/Kobo/Google Play), `1280x720` (Gumroad/Payhip), `600x600` (Thumbnail).
+   - **03 ảnh bìa sắc nét chuẩn mặc định đã duyệt (`ASSETS/APPROVED_MASTER_COVERS/`):** `1600x2560` (KDP/Kobo/Google Play), `1280x720` (Gumroad/Payhip), `600x600` (Thumbnail) — thay thế hoàn toàn mọi khung tròn trống.
+   - **QUY TẮC KHÓA CỨNG HÌNH ẢNH & CHÂN DUNG THẬT `DRHAODUONG` (ÁP DỤNG VĨNH VIỄN):**
+     * Mọi bìa sách và ấn phẩm về sau bắt buộc lấy đúng **khuôn mặt thật đã duyệt của `DRHAODUONG`** trong `ASSETS/APPROVED_MASTER_COVERS/` (đã tinh chỉnh trẻ trung, bớt nếp nhăn tự nhiên, giữ nguyên kính và thần thái) làm chuẩn cố định; **tuyệt đối không xuất vòng tròn trống**.
+     * Chữ **`DRHAODUONG`** (ấn bản Tiếng Anh) hoặc **`CHÂN DUNG DRHAODUONG`** (ấn bản Tiếng Việt) luôn uốn cong nằm gọn bên trong khung tròn viền vàng kim (`#C59B27`).
+     * **Trang phục tự động khớp đúng từng chủ đề bài viết:**
+       - **Áo blouse trắng:** Chủ đề Y khoa / Sức khỏe (Thứ Hai, Thứ Tư, Fanpage Y khoa, ấn phẩm y chứng PubMed/WHO).
+       - **Áo vest lịch lãm:** Chủ đề Xã hội / Sự nghiệp / Doanh nhân / Tài sản (Thứ Ba, Thứ Bảy, LinkedIn, ấn phẩm điều hành).
+       - **Đồ vận động gọn gàng:** Chủ đề Cơ lõi / Vùng chậu / Năng lượng bền vững (Thứ Sáu, Video thực hành).
    - **Video dọc `08_VIDEO_9x16_SAFE_ZONE.mp4`** (`1080x1920`, vùng an toàn TikTok/Reels/Shorts, mã QR cổng VIP, watermark `DRHAODUONG`).
    - **Cổng thu Data 4 trường** (Họ tên, Email, SĐT/WhatsApp, Quốc gia) có 2 nút `[ 🇻🇳 TIẾNG VIỆT ] | [ 🇺🇸 ENGLISH (US) ]` nối Google Apps Script miễn phí (không lộ Bot Token Telegram trong HTML), tự lưu Google Sheets, tự gửi Email tặng sách và bắn tin Telegram. Tự đếm ngược Pha 1 (14 ngày đầu tặng `$0` thu Data) → Pha 2 (mở bán từ Ngày 15).
    - **Mã QR (`VIP_GATE_QR.png`)** nhúng sau Lời mở đầu và cuối mỗi Ebook.
